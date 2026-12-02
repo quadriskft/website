@@ -1058,11 +1058,17 @@
  },
  "6612225-elso-oszlop-90-70-alu-elox-d": {
   "order": 1,
-  "name": "Első oszlop 90/70 mm D, eloxált"
+  "name": "Első oszlop 90/70 mm D, eloxált",
+  "specs": {
+   "Ötvözet": "EN AW-6060 T66"
+  }
  },
  "6612226-hatso-oszlop-128-35-alu-elox-d": {
   "order": 2,
-  "name": "Hátsó oszlop 128/35 mm D, eloxált"
+  "name": "Hátsó oszlop 128/35 mm D, eloxált",
+  "specs": {
+   "Ötvözet": "EN AW-6060 T66"
+  }
  },
  "66177147-max-os-elso-elox-oszlop-3000-mm": {
   "order": 12,
