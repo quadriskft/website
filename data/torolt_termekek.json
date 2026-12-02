@@ -1999,5 +1999,17 @@
   "code": "126514",
   "date": "2026-11-23",
   "reason": "a Quadris kérésére törölve"
+ },
+ "utanfuto-es-loszallito-gumiszonyeg-tm-27-0-1200-2400": {
+  "name": "Utánfutó- és lószállító gumiszőnyeg 27 mm, 1200×2400 mm",
+  "code": "TM 27/0",
+  "date": "2026-12-02",
+  "reason": "duplikátum: azonos a G 27/2400x1200 Rampaszőnyeg termékkel (a Quadris jelzése)"
+ },
+ "utanfuto-es-loszallito-gumiszonyeg-lm-17-0-1550-1750": {
+  "name": "Utánfutó- és lószállító gumiszőnyeg 17 mm, 1550×1750 mm",
+  "code": "LM 17/0",
+  "date": "2026-12-02",
+  "reason": "duplikátum: azonos a G 17/1750x1550 mm Rámpaszőnyeg termékkel (a Quadris jelzése)"
  }
 }

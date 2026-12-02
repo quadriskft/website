@@ -5175,11 +5175,31 @@
    "Felület": "eloxált"
   }
  },
- "utanfuto-es-loszallito-gumiszonyeg-lm-17-0-1550-1750": {
-  "move": {
-   "group": "gumiszonyegek",
-   "category": "rampa-szonyeg"
+ "g-27-2400x1200-rampaszonyeg": {
+  "specs": {
+   "Anyagminőség": "NR/SBR",
+   "Szín": "fekete",
+   "Keménység": "65 Shore A +/- 5",
+   "Fajsúly": "1,5 g/cm³",
+   "Szakítószilárdság": "3 MPa",
+   "Szakadási nyúlás": "200%",
+   "Min. hőmérséklet": "-20°C",
+   "Max. hőmérséklet": "70°C"
   },
-  "code": "17/1550x1750"
+  "description": "Csúszásmentes, könnyen tisztítható gumiszőnyeg lószállító felépítményekbe, utánfutókba és istállókba."
+ },
+ "g-17-1750x1550-mm-rampaszonyeg": {
+  "code": "17/1550x1750",
+  "specs": {
+   "Anyagminőség": "NR/SBR",
+   "Szín": "fekete",
+   "Min. hőmérséklet": "-20°C",
+   "Max. hőmérséklet": "70°C",
+   "Fajsúly": "1,5 g/cm³",
+   "Keménység": "65 Shore A +/- 5",
+   "Szakítószilárdság": "3 MPa",
+   "Szakadási nyúlás": "200%"
+  },
+  "description": "Csúszásmentes, könnyen tisztítható gumiszőnyeg lószállító felépítményekbe, utánfutókba és istállókba."
  }
 }
