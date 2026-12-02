@@ -37,9 +37,9 @@ export const quote = {
     const existing = items.find((i) => i.slug === product.slug);
     const n = String(note ?? '').trim();
     if (existing) {
-      existing.qty = clampQty(existing.qty + qty);
+      existing.qty = clampQty(existing.qty + qty, !!existing.sqmPerM);
       if (n) existing.note = (existing.note ? `${existing.note}; ${n}` : n).slice(0, 300);
-    } else items.push({ ...product, qty: clampQty(qty), note: n.slice(0, 300) });
+    } else items.push({ ...product, qty: clampQty(qty, !!product.sqmPerM), note: n.slice(0, 300) });
     save(items);
   },
   // Profil: hossz × darab méretsorok (cuts) és megjegyzés; ugyanazon hossz darabszáma összeadódik
@@ -79,7 +79,7 @@ export const quote = {
       if (item.cuts.length) item.qty = item.stock ? barsNeeded(item.cuts, item.stock) : totalPcs(item.cuts);
       else delete item.cuts;
     }
-    if ('qty' in changes) item.qty = clampQty(item.qty);
+    if ('qty' in changes) item.qty = clampQty(item.qty, !!item.sqmPerM);
     save(items);
   },
   remove(slug) {
@@ -94,8 +94,10 @@ export const quote = {
   },
 };
 
-export function clampQty(value) {
-  const n = Math.round(Number(value));
+// frac: tört mennyiség is megadható (méterre rendelhető lemezek) – két tizedesre kerekítve, legalább 1
+export function clampQty(value, frac = false) {
+  const v = Number(String(value).replace(',', '.'));
+  const n = frac ? Math.round(v * 100) / 100 : Math.round(v);
   return Number.isFinite(n) ? Math.min(Math.max(n, 1), 99999) : 1;
 }
 

@@ -131,7 +131,7 @@ import { SITE } from '../lib/site.js';
         <div class="item-side">
           ${i.cuts?.length ? cutTotal(i) : `<div class="qty">
             <button type="button" data-step="-1" aria-label="Kevesebb">${icon.minus}</button>
-            <input type="number" min="1" value="${i.qty}" data-qty inputmode="numeric" aria-label="Mennyiség">
+            <input type="number" min="1" value="${i.qty}" data-qty ${i.sqmPerM ? 'step="0.1" data-frac inputmode="decimal"' : 'inputmode="numeric"'} aria-label="Mennyiség">
             <button type="button" data-step="1" aria-label="Több">${icon.plus}</button>
           </div>${i.unit ? `<small class="qty-unit" data-unit>${unitText(i)}</small>` : ''}`}
           <button type="button" class="remove" data-remove aria-label="Tétel törlése">${icon.trash}</button>
@@ -155,7 +155,7 @@ import { SITE } from '../lib/site.js';
     const step = e.target.closest('[data-step]');
     if (step) {
       const input = li.querySelector('[data-qty]');
-      input.value = String(clampQty(Number(input.value) + Number(step.dataset.step)));
+      input.value = String(clampQty(Number(input.value) + Number(step.dataset.step), 'frac' in input.dataset));
       quote.update(slug, { qty: Number(input.value) });
       refreshUnit(li);
     }
@@ -184,7 +184,7 @@ import { SITE } from '../lib/site.js';
     const li = e.target.closest('.item');
     if (!li) return;
     if (e.target.matches('[data-qty]')) {
-      e.target.value = String(clampQty(e.target.value));
+      e.target.value = String(clampQty(e.target.value, 'frac' in e.target.dataset));
       quote.update(li.dataset.slug, { qty: Number(e.target.value) });
       refreshUnit(li);
     }
@@ -242,7 +242,7 @@ import { SITE } from '../lib/site.js';
   const listText = () =>
     quote
       .items()
-      .map((i, n) => `${n + 1}. ${i.code ? `[${i.code}] ` : ''}${i.name}${i.custom ? ' (egyedi tétel)' : ''} – ${i.qty} ${i.unit ? unitText(i) : 'db'}${i.cuts?.length ? ` (${i.stock ? `${i.stock} mm-es szálból méretre vágva: ` : ''}${cutsText(i.cuts)})` : ''}${i.note ? ` – ${i.note}` : ''}${i.config?.length ? `\n   ${i.config.map((c) => `${c.label}: ${c.value}`).join('; ')}` : ''}`)
+      .map((i, n) => `${n + 1}. ${i.code ? `[${i.code}] ` : ''}${i.name}${i.custom ? ' (egyedi tétel)' : ''} – ${i.qty.toLocaleString('hu-HU', { maximumFractionDigits: 2 })} ${i.unit ? unitText(i) : 'db'}${i.cuts?.length ? ` (${i.stock ? `${i.stock} mm-es szálból méretre vágva: ` : ''}${cutsText(i.cuts)})` : ''}${i.note ? ` – ${i.note}` : ''}${i.config?.length ? `\n   ${i.config.map((c) => `${c.label}: ${c.value}`).join('; ')}` : ''}`)
       .join('\n');
 
   $('[data-copy-list]').addEventListener('click', async () => {

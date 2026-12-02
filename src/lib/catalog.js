@@ -456,7 +456,7 @@ function withSqm(p) {
   const sqm = w / 1000;
   const specs = { ...p.specs, 'Minimális rendelés': `1 m (${huNum(sqm)} m²)` };
   return { ...p, specs, unit: 'm', sqmPerM: sqm,
-    orderNote: `Méterre rendelhető, a legkisebb mennyiség 1 m. Az elszámolás négyzetméterre történik: 1 m = ${huNum(sqm)} m² (${w} mm szélesség).` };
+    orderNote: `Méterre rendelhető – tört mennyiség is megadható (pl. 2,5 m) –, a legkisebb mennyiség 1 m. Az elszámolás négyzetméterre történik: 1 m = ${huNum(sqm)} m² (${w} mm szélesség).` };
 }
 
 const CORNER_POST_CUT = ['6612225-', '6612226-', '66k0800-', '6639604-', '6639692-'];

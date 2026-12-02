@@ -198,7 +198,7 @@ const jsonLd = [
             <div class="order-row">
                 <div class="qty" data-qty>
                   <button type="button" data-step="-1" aria-label="Kevesebb"><Icon name="Minus" /></button>
-                  <input type="number" id="qty" min="1" max="99999" value="1" inputmode="numeric" aria-label="Darab" />
+                  <input type="number" id="qty" min="1" max="99999" value="1" step={product.sqmPerM ? '0.1' : undefined} data-frac={product.sqmPerM ? '' : undefined} inputmode={product.sqmPerM ? 'decimal' : 'numeric'} aria-label={product.unit ? `Mennyiség (${product.unit})` : 'Darab'} />
                   <button type="button" data-step="1" aria-label="Több"><Icon name="Plus" /></button>
                 </div>
                 {product.unit && <span class="qty-unit">{product.unit}</span>}
@@ -273,7 +273,7 @@ const jsonLd = [
             <div class="order-row">
               <div class="qty" data-qty>
                 <button type="button" data-step="-1" aria-label="Kevesebb"><Icon name="Minus" /></button>
-                <input type="number" id="qty" min="1" max="99999" value="1" inputmode="numeric" aria-label={product.unit ? `Mennyiség (${product.unit})` : 'Mennyiség'} />
+                <input type="number" id="qty" min="1" max="99999" value="1" step={product.sqmPerM ? '0.1' : undefined} data-frac={product.sqmPerM ? '' : undefined} inputmode={product.sqmPerM ? 'decimal' : 'numeric'} aria-label={product.unit ? `Mennyiség (${product.unit})` : 'Mennyiség'} />
                 <button type="button" data-step="1" aria-label="Több"><Icon name="Plus" /></button>
               </div>
               {product.unit && <span class="qty-unit">{product.unit}</span>}
@@ -412,7 +412,7 @@ const jsonLd = [
     if (!input) return;
     const per = Number(out.dataset.sqm);
     const show = () => {
-      const q = Math.max(1, Math.floor(Number(input.value) || 1));
+      const q = clampQty(input.value || 1, true);
       out.textContent = `= ${(q * per).toLocaleString('hu-HU', { maximumFractionDigits: 2 })} m²`;
     };
     input.addEventListener('input', show);
@@ -485,10 +485,10 @@ const jsonLd = [
   if (input) {
     document.querySelectorAll('[data-qty] [data-step]').forEach((btn) =>
       btn.addEventListener('click', () => {
-        input.value = String(clampQty(Number(input.value) + Number(btn.dataset.step)));
+        input.value = String(clampQty(Number(input.value) + Number(btn.dataset.step), 'frac' in input.dataset));
       }),
     );
-    input.addEventListener('change', () => (input.value = String(clampQty(input.value))));
+    input.addEventListener('change', () => (input.value = String(clampQty(input.value, 'frac' in input.dataset))));
   }
 
   // Nagyítás: a fő képre kattintva teljes képernyőn, nagyítható / görgethető (méretezett rajzok méretszámai)
