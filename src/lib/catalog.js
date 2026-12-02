@@ -461,7 +461,7 @@ function withSqm(p) {
 
 // Tekercsben árult, meg nem bontott lemezáru: tekercsre rendelhető, négyzetméterre számlázva (a Quadris kérése)
 function withRoll(p) {
-  const ROLLS = { 'g-10x1000-soft-gumi': { m: 20 } };  // tekercshossz (m)
+  const ROLLS = { 'g-10x1000-soft-gumi': { m: 20 }, 'g-8x1000-soft-gumi': { m: 20 } };  // tekercshossz (m)
   const r = ROLLS[p.slug];
   const w = Number(String(p.specs?.['Szélesség'] ?? '').replace(/\s/g, '').match(/^(\d+)mm$/)?.[1]);
   if (!r || !w || p.unit) return p;
