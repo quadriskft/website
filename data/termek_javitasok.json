@@ -744,7 +744,9 @@
    "Hossz": "2500 mm",
    "Tömeg": "7,95 kg/db (2500 mm)",
    "Fajlagos tömeg": "3,181 kg/m",
-   "Mértékegység": "db"
+   "Mértékegység": "db",
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
   },
   "order": 6,
   "name": "MINI hátsó oszlop 110/166 mm, eloxált"
@@ -754,7 +756,9 @@
    "Hossz": "2500 mm",
    "Tömeg": "7,27 kg/db (2500 mm)",
    "Fajlagos tömeg": "2,908 kg/m",
-   "Mértékegység": "db"
+   "Mértékegység": "db",
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
   },
   "order": 7,
   "name": "MINI hátsó oszlop HN 110/138 mm, eloxált"
@@ -764,7 +768,9 @@
    "Hossz": "2500 mm",
    "Tömeg": "5,57 kg/db (2500 mm)",
    "Fajlagos tömeg": "2,228 kg/m",
-   "Mértékegység": "db"
+   "Mértékegység": "db",
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
   },
   "order": 3,
   "name": "MINI első oszlop 100 mm, eloxált"
@@ -774,7 +780,9 @@
    "Hossz": "2500 mm",
    "Tömeg": "7,04 kg/db (2500 mm)",
    "Fajlagos tömeg": "2,818 kg/m",
-   "Mértékegység": "db"
+   "Mértékegység": "db",
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
   },
   "order": 4,
   "name": "MINI első oszlop FLAT, eloxált"
@@ -784,7 +792,9 @@
    "Mértékegység": "db",
    "Hossz": "2800 mm (igény szerint más hosszban is)",
    "Tömeg": "15,51 kg/db (2800 mm)",
-   "Fajlagos tömeg": "5,539 kg/m"
+   "Fajlagos tömeg": "5,539 kg/m",
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
   },
   "orderNote": "Igény szerint más hosszban is rendelhető – adja meg a megjegyzésben.",
   "order": 8,
@@ -795,7 +805,9 @@
    "Mértékegység": "db",
    "Hossz": "2800 mm (igény szerint más hosszban is)",
    "Tömeg": "15,16 kg/db (2800 mm)",
-   "Fajlagos tömeg": "5,413 kg/m"
+   "Fajlagos tömeg": "5,413 kg/m",
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
   },
   "orderNote": "Igény szerint más hosszban is rendelhető – adja meg a megjegyzésben.",
   "order": 11,
@@ -817,7 +829,9 @@
    "Mértékegység": "db",
    "Hossz": "2800 mm (igény szerint más hosszban is)",
    "Tömeg": "18,72 kg/db (2800 mm)",
-   "Fajlagos tömeg": "6,685 kg/m"
+   "Fajlagos tömeg": "6,685 kg/m",
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
   },
   "orderNote": "Igény szerint más hosszban is rendelhető – adja meg a megjegyzésben.",
   "order": 9,
@@ -1073,35 +1087,65 @@
  "66177147-max-os-elso-elox-oszlop-3000-mm": {
   "order": 12,
   "name": "MAX első oszlop 3000 mm, eloxált",
-  "code": "66217730"
+  "code": "66217730",
+  "specs": {
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
+  }
  },
  "66177137-max-os-elso-elox-oszlop-3150-mm": {
   "order": 13,
-  "name": "MAX első oszlop 3150 mm, eloxált"
+  "name": "MAX első oszlop 3150 mm, eloxált",
+  "specs": {
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
+  }
  },
  "66177300-max-os-elso-elox-oszlop-3300-mm": {
   "order": 14,
-  "name": "MAX első oszlop 3300 mm, eloxált"
+  "name": "MAX első oszlop 3300 mm, eloxált",
+  "specs": {
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
+  }
  },
  "6639692-max-elso-oszlop-exl-elox": {
   "order": 15,
-  "name": "MAX első oszlop Q, eloxált"
+  "name": "MAX első oszlop Q, eloxált",
+  "specs": {
+   "Ötvözet": "EN AW-6063"
+  }
  },
  "6635245-max-os-hatso-elox-oszlop-3000-mm": {
   "order": 16,
-  "name": "MAX hátsó oszlop 3000 mm, eloxált"
+  "name": "MAX hátsó oszlop 3000 mm, eloxált",
+  "specs": {
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
+  }
  },
  "6635255-max-os-hatso-elox-oszlop-3150-mm": {
   "order": 17,
-  "name": "MAX hátsó oszlop 3150 mm, eloxált"
+  "name": "MAX hátsó oszlop 3150 mm, eloxált",
+  "specs": {
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
+  }
  },
  "6635300-max-os-hatso-elox-oszlop-3300-mm": {
   "order": 18,
-  "name": "MAX hátsó oszlop 3300 mm, eloxált"
+  "name": "MAX hátsó oszlop 3300 mm, eloxált",
+  "specs": {
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
+  }
  },
  "6639604-max-hatso-oszlop-exl-elox": {
   "order": 19,
-  "name": "MAX hátsó oszlop Q, eloxált"
+  "name": "MAX hátsó oszlop Q, eloxált",
+  "specs": {
+   "Ötvözet": "EN AW-6063"
+  }
  },
  "100001-dugo-perforalt-acel-kerethez": {
   "move": {
@@ -3229,13 +3273,21 @@
   "name": "Takaró gumi acél C sínhez CP"
  },
  "6613366-al-eco-120-mm-kulso-palast-profil-elox": {
-  "name": "Alumínium hátsó lezáró profil 120 mm esővetővel"
+  "name": "Alumínium hátsó lezáró profil 120 mm esővetővel",
+  "specs": {
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
+  }
  },
  "6613365-al-eco-merevito-profil-natur": {
   "name": "AL/ECO merevítő profil, natúr"
  },
  "alu-elso-takaro-lemez": {
-  "name": "Alu első takaró lemez"
+  "name": "Alu első takaró lemez",
+  "specs": {
+   "Ötvözet": "EN AW-6063",
+   "Anyag": null
+  }
  },
  "66k0800-alu-zartszelveny-80x35-4r-elox": {
   "name": "Alu zártszelvény 80x35/4R, eloxált"
