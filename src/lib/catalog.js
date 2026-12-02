@@ -149,7 +149,7 @@ const withStock = (p) => (STOCK_GROUPS.has(p.group) && (excelSlugs.has(p.slug) |
 const GROUP_MERGES = { 'ponyvarendszer-kiegeszitok': 'elhuzhato-roloponyvas-rendszer' };
 // A Quadris által törlésre jelölt termékek (data/torolt_termekek.json) sehol nem jelennek meg
 export const products = [...excelProducts, ...extendedProducts, ...cloneProducts].filter((p) => !deleted[p.slug])
-  .map(withoutSupplierCodes).map(withoutProfileGeometry).map(withMudguardWeight).map(withWeightLabel).map(withCarton).map(withRoll).map(withSqm).map(withStock)
+  .map(withoutSupplierCodes).map(withoutProfileGeometry).map(withMudguardWeight).map(withWeightLabel).map(withCarton).map(withRoll).map(withSheet).map(withSqm).map(withStock)
   .map((p) => (GROUP_MERGES[p.group] ? { ...p, group: GROUP_MERGES[p.group] } : p));
 
 // Alkategóriák átnevezése (a Quadris kérésére a gyártó saját írásmódja szerint)
@@ -469,6 +469,17 @@ function withRoll(p) {
   const specs = { ...p.specs, 'Tekercs hossz': `${huNum(r.m)} m`, 'Kiszerelés (1 tekercs)': `${huNum(r.m)} m = ${huNum(sqm)} m²`, 'Minimális rendelés': `1 tekercs (${huNum(r.m)} m)` };
   return { ...p, specs, unit: 'tekercs', cartonM: r.m, sqmPerM: sqm,
     orderNote: `Tekercsre rendelhető: 1 tekercs = ${huNum(r.m)} m (${huNum(sqm)} m²). A tekercset nem vágjuk meg – a mennyiség tekercsben értendő, a számlázás négyzetméterre történik.` };
+}
+
+// Puha gumi lapok (táblás áru): darabra rendelhetők (min. 1 db), négyzetméterre számlázva – a lap méretéből számolva
+function withSheet(p) {
+  if (p.group !== 'gumiszonyegek' || p.category !== 'soft-gumi' || p.unit) return p;
+  const m = String(p.specs?.['Méret'] ?? '').replace(/\s/g, '').match(/^(\d+)×(\d+)mm$/);
+  if (!m) return p;
+  const sqm = Number(m[1]) * Number(m[2]) / 1e6;
+  const specs = { ...p.specs, 'Minimális rendelés': `1 db (${huNum(sqm)} m²)` };
+  return { ...p, specs, unit: 'db', sqmPerM: sqm,
+    orderNote: `Darabra rendelhető, a legkisebb mennyiség 1 db. A számlázás négyzetméterre történik: 1 db = ${huNum(sqm)} m² (${m[1]} × ${m[2]} mm).` };
 }
 
 const CORNER_POST_CUT = ['6612225-', '6612226-', '66k0800-', '6639604-', '6639692-'];
