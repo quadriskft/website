@@ -5201,5 +5201,18 @@
    "Szakadási nyúlás": "200%"
   },
   "description": "Csúszásmentes, könnyen tisztítható gumiszőnyeg lószállító felépítményekbe, utánfutókba és istállókba."
+ },
+ "g-4x1200x10000-noppos-gumiszonyeg": {
+  "specs": {
+   "Anyagminőség": "NR/SBR",
+   "Szín": "fekete",
+   "Min. hőmérséklet": "-20°C",
+   "Max. hőmérséklet": "70°C",
+   "Fajsúly": "1,5 g/cm³",
+   "Keménység": "70 Shore A +/- 5",
+   "Szakítószilárdság": "3 MPa",
+   "Szakadási nyúlás": "200%"
+  },
+  "description": "Noppos felületű, csúszásgátló gumiszőnyeg rakterek, rámpák és járófelületek burkolására."
  }
 }

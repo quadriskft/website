@@ -2011,5 +2011,11 @@
   "code": "LM 17/0",
   "date": "2026-12-02",
   "reason": "duplikátum: azonos a G 17/1750x1550 mm Rámpaszőnyeg termékkel (a Quadris jelzése)"
+ },
+ "noppos-gumiszonyeg-sm-4-0-1200-10000": {
+  "name": "Noppos gumiszőnyeg 4 mm, 1200×10000 mm",
+  "code": "SM 4/0",
+  "date": "2026-12-02",
+  "reason": "duplikátum: összevonva a G 4x1200x10000 Noppos gumiszőnyeg termékkel (a Quadris kérése)"
  }
 }
