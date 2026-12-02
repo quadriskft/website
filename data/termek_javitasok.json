@@ -4806,7 +4806,10 @@
   }
  },
  "g-10x1000-soft-gumi": {
-  "name": "G 10x1000 puha gumi"
+  "name": "G 10x1000 puha gumi",
+  "specs": {
+   "Anyag": "EPDM"
+  }
  },
  "g-10x1000x2000-soft-gumi-lap": {
   "name": "G 10x1000x2000 puha gumi lap"

@@ -198,11 +198,11 @@ const jsonLd = [
             <div class="order-row">
                 <div class="qty" data-qty>
                   <button type="button" data-step="-1" aria-label="Kevesebb"><Icon name="Minus" /></button>
-                  <input type="number" id="qty" min="1" max="99999" value="1" step={product.sqmPerM ? '0.1' : undefined} data-frac={product.sqmPerM ? '' : undefined} inputmode={product.sqmPerM ? 'decimal' : 'numeric'} aria-label={product.unit ? `Mennyiség (${product.unit})` : 'Darab'} />
+                  <input type="number" id="qty" min="1" max="99999" value="1" step={product.sqmPerM && product.unit === 'm' ? '0.1' : undefined} data-frac={product.sqmPerM && product.unit === 'm' ? '' : undefined} inputmode={product.sqmPerM && product.unit === 'm' ? 'decimal' : 'numeric'} aria-label={product.unit ? `Mennyiség (${product.unit})` : 'Darab'} />
                   <button type="button" data-step="1" aria-label="Több"><Icon name="Plus" /></button>
                 </div>
                 {product.unit && <span class="qty-unit">{product.unit}</span>}
-                {product.sqmPerM && <span class="qty-sqm" data-sqm={product.sqmPerM} aria-live="polite">= {product.sqmPerM.toLocaleString('hu-HU', { maximumFractionDigits: 2 })} m²</span>}
+                {product.sqmPerM && <span class="qty-sqm" data-sqm={product.sqmPerM} data-len={product.cartonM} aria-live="polite">= {product.cartonM ? `${product.cartonM.toLocaleString('hu-HU', { maximumFractionDigits: 2 })} m · ` : ''}{product.sqmPerM.toLocaleString('hu-HU', { maximumFractionDigits: 2 })} m²</span>}
                 <button type="button" class="btn btn-primary add-main" data-variant-add data-add-to-quote={JSON.stringify({ ...publicProduct({ ...product, family: true }), name: `${family.name} – ${familyMembers.find((m) => m.slug === product.slug)?.value}` })} data-qty-from="#qty" data-note-from={family.input ? '#kert-meret' : undefined}>
                   <span class="label">Ajánlatkérőbe</span>
                 </button>
@@ -273,11 +273,11 @@ const jsonLd = [
             <div class="order-row">
               <div class="qty" data-qty>
                 <button type="button" data-step="-1" aria-label="Kevesebb"><Icon name="Minus" /></button>
-                <input type="number" id="qty" min="1" max="99999" value="1" step={product.sqmPerM ? '0.1' : undefined} data-frac={product.sqmPerM ? '' : undefined} inputmode={product.sqmPerM ? 'decimal' : 'numeric'} aria-label={product.unit ? `Mennyiség (${product.unit})` : 'Mennyiség'} />
+                <input type="number" id="qty" min="1" max="99999" value="1" step={product.sqmPerM && product.unit === 'm' ? '0.1' : undefined} data-frac={product.sqmPerM && product.unit === 'm' ? '' : undefined} inputmode={product.sqmPerM && product.unit === 'm' ? 'decimal' : 'numeric'} aria-label={product.unit ? `Mennyiség (${product.unit})` : 'Mennyiség'} />
                 <button type="button" data-step="1" aria-label="Több"><Icon name="Plus" /></button>
               </div>
               {product.unit && <span class="qty-unit">{product.unit}</span>}
-                {product.sqmPerM && <span class="qty-sqm" data-sqm={product.sqmPerM} aria-live="polite">= {product.sqmPerM.toLocaleString('hu-HU', { maximumFractionDigits: 2 })} m²</span>}
+                {product.sqmPerM && <span class="qty-sqm" data-sqm={product.sqmPerM} data-len={product.cartonM} aria-live="polite">= {product.cartonM ? `${product.cartonM.toLocaleString('hu-HU', { maximumFractionDigits: 2 })} m · ` : ''}{product.sqmPerM.toLocaleString('hu-HU', { maximumFractionDigits: 2 })} m²</span>}
               <button type="button" class="btn btn-primary add-main" data-add-to-quote={JSON.stringify(publicProduct(product))} data-qty-from="#qty">
                 <span class="label">Ajánlatkérőbe</span>
               </button>
@@ -412,8 +412,10 @@ const jsonLd = [
     if (!input) return;
     const per = Number(out.dataset.sqm);
     const show = () => {
-      const q = clampQty(input.value || 1, true);
-      out.textContent = `= ${(q * per).toLocaleString('hu-HU', { maximumFractionDigits: 2 })} m²`;
+      const q = clampQty(input.value || 1, 'frac' in input.dataset);
+      const hu = (n: number) => n.toLocaleString('hu-HU', { maximumFractionDigits: 2 });
+      const len = Number(out.dataset.len);   // tekercses áru: a tekercs hossza (m)
+      out.textContent = `= ${len ? `${hu(q * len)} m · ` : ''}${hu(q * per)} m²`;
     };
     input.addEventListener('input', show);
     input.addEventListener('change', show);

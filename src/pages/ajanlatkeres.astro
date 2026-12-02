@@ -131,7 +131,7 @@ import { SITE } from '../lib/site.js';
         <div class="item-side">
           ${i.cuts?.length ? cutTotal(i) : `<div class="qty">
             <button type="button" data-step="-1" aria-label="Kevesebb">${icon.minus}</button>
-            <input type="number" min="1" value="${i.qty}" data-qty ${i.sqmPerM ? 'step="0.1" data-frac inputmode="decimal"' : 'inputmode="numeric"'} aria-label="Mennyiség">
+            <input type="number" min="1" value="${i.qty}" data-qty ${i.sqmPerM && i.unit === 'm' ? 'step="0.1" data-frac inputmode="decimal"' : 'inputmode="numeric"'} aria-label="Mennyiség">
             <button type="button" data-step="1" aria-label="Több">${icon.plus}</button>
           </div>${i.unit ? `<small class="qty-unit" data-unit>${unitText(i)}</small>` : ''}`}
           <button type="button" class="remove" data-remove aria-label="Tétel törlése">${icon.trash}</button>
@@ -228,7 +228,8 @@ import { SITE } from '../lib/site.js';
   function unitText(i) {
     const hu = (n) => n.toLocaleString('hu-HU', { maximumFractionDigits: 2 });
     // méterre rendelhető, négyzetméterre elszámolt lemez (üvegszálas poliészter): „3 m · 5,7 m²”
-    if (i.sqmPerM) return `${i.unit} · ${hu(i.qty * i.sqmPerM)} m²`;
+    // tekercsre rendelhető, m²-re számlázott áru: „2 tekercs · 40 m · 40 m²”
+    if (i.sqmPerM) return `${i.unit}${i.cartonM ? ` · ${hu(i.qty * i.cartonM)} m` : ''} · ${hu(i.qty * i.sqmPerM)} m²`;
     return `${i.unit}${i.cartonM ? ` · ${hu(i.qty * i.cartonM)} m` : ''}`;
   }
 

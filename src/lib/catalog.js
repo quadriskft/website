@@ -149,7 +149,7 @@ const withStock = (p) => (STOCK_GROUPS.has(p.group) && (excelSlugs.has(p.slug) |
 const GROUP_MERGES = { 'ponyvarendszer-kiegeszitok': 'elhuzhato-roloponyvas-rendszer' };
 // A Quadris által törlésre jelölt termékek (data/torolt_termekek.json) sehol nem jelennek meg
 export const products = [...excelProducts, ...extendedProducts, ...cloneProducts].filter((p) => !deleted[p.slug])
-  .map(withoutSupplierCodes).map(withoutProfileGeometry).map(withMudguardWeight).map(withWeightLabel).map(withCarton).map(withSqm).map(withStock)
+  .map(withoutSupplierCodes).map(withoutProfileGeometry).map(withMudguardWeight).map(withWeightLabel).map(withCarton).map(withRoll).map(withSqm).map(withStock)
   .map((p) => (GROUP_MERGES[p.group] ? { ...p, group: GROUP_MERGES[p.group] } : p));
 
 // Alkategóriák átnevezése (a Quadris kérésére a gyártó saját írásmódja szerint)
@@ -457,6 +457,18 @@ function withSqm(p) {
   const specs = { ...p.specs, 'Minimális rendelés': `1 m (${huNum(sqm)} m²)` };
   return { ...p, specs, unit: 'm', sqmPerM: sqm,
     orderNote: `Méterre rendelhető – tört mennyiség is megadható (pl. 2,5 m) –, a legkisebb mennyiség 1 m. Az elszámolás négyzetméterre történik: 1 m = ${huNum(sqm)} m² (${w} mm szélesség).` };
+}
+
+// Tekercsben árult, meg nem bontott lemezáru: tekercsre rendelhető, négyzetméterre számlázva (a Quadris kérése)
+function withRoll(p) {
+  const ROLLS = { 'g-10x1000-soft-gumi': { m: 20 } };  // tekercshossz (m)
+  const r = ROLLS[p.slug];
+  const w = Number(String(p.specs?.['Szélesség'] ?? '').replace(/\s/g, '').match(/^(\d+)mm$/)?.[1]);
+  if (!r || !w || p.unit) return p;
+  const sqm = r.m * w / 1000;
+  const specs = { ...p.specs, 'Tekercs hossz': `${huNum(r.m)} m`, 'Kiszerelés (1 tekercs)': `${huNum(r.m)} m = ${huNum(sqm)} m²`, 'Minimális rendelés': `1 tekercs (${huNum(r.m)} m)` };
+  return { ...p, specs, unit: 'tekercs', cartonM: r.m, sqmPerM: sqm,
+    orderNote: `Tekercsre rendelhető: 1 tekercs = ${huNum(r.m)} m (${huNum(sqm)} m²). A tekercset nem vágjuk meg – a mennyiség tekercsben értendő, a számlázás négyzetméterre történik.` };
 }
 
 const CORNER_POST_CUT = ['6612225-', '6612226-', '66k0800-', '6639604-', '6639692-'];

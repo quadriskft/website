@@ -37,9 +37,9 @@ export const quote = {
     const existing = items.find((i) => i.slug === product.slug);
     const n = String(note ?? '').trim();
     if (existing) {
-      existing.qty = clampQty(existing.qty + qty, !!existing.sqmPerM);
+      existing.qty = clampQty(existing.qty + qty, existing.unit === 'm' && !!existing.sqmPerM);
       if (n) existing.note = (existing.note ? `${existing.note}; ${n}` : n).slice(0, 300);
-    } else items.push({ ...product, qty: clampQty(qty, !!product.sqmPerM), note: n.slice(0, 300) });
+    } else items.push({ ...product, qty: clampQty(qty, product.unit === 'm' && !!product.sqmPerM), note: n.slice(0, 300) });
     save(items);
   },
   // Profil: hossz × darab méretsorok (cuts) és megjegyzés; ugyanazon hossz darabszáma összeadódik
@@ -79,7 +79,7 @@ export const quote = {
       if (item.cuts.length) item.qty = item.stock ? barsNeeded(item.cuts, item.stock) : totalPcs(item.cuts);
       else delete item.cuts;
     }
-    if ('qty' in changes) item.qty = clampQty(item.qty, !!item.sqmPerM);
+    if ('qty' in changes) item.qty = clampQty(item.qty, item.unit === 'm' && !!item.sqmPerM);
     save(items);
   },
   remove(slug) {
