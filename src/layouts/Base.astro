@@ -376,7 +376,7 @@ const fontCss = fallbackFace +
         if (p.variants) { location.href = `/termek/${p.slug}#rendeles`; return; }
         if (quote.has(p.slug)) { showToast(`Már szerepel az ajánlatkérő listán: ${p.name}`); return; }
         const product = { slug: p.slug, code: p.code, name: p.name, group: p.group, image: p.image,
-          ...(p.codeLabel ? { codeLabel: p.codeLabel } : {}), ...(p.unit ? { unit: p.unit, cartonM: p.cartonM } : {}), ...(p.profile ? { profile: true } : {}) };
+          ...(p.codeLabel ? { codeLabel: p.codeLabel } : {}), ...(p.unit ? { unit: p.unit, cartonM: p.cartonM, sqmPerM: p.sqmPerM } : {}), ...(p.profile ? { profile: true } : {}) };
         // profil: egy teljes szál kerül a listára, a hossz és a darabszám az ajánlatkérő oldalon átírható
         if (p.profile) quote.addCuts(product, [{ len: p.stock, pcs: 1 }], '', p.bar ? p.stock : 0);
         else quote.add(product, 1);

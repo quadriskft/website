@@ -202,6 +202,7 @@ const jsonLd = [
                   <button type="button" data-step="1" aria-label="Több"><Icon name="Plus" /></button>
                 </div>
                 {product.unit && <span class="qty-unit">{product.unit}</span>}
+                {product.sqmPerM && <span class="qty-sqm" data-sqm={product.sqmPerM} aria-live="polite">= {product.sqmPerM.toLocaleString('hu-HU', { maximumFractionDigits: 2 })} m²</span>}
                 <button type="button" class="btn btn-primary add-main" data-variant-add data-add-to-quote={JSON.stringify({ ...publicProduct({ ...product, family: true }), name: `${family.name} – ${familyMembers.find((m) => m.slug === product.slug)?.value}` })} data-qty-from="#qty" data-note-from={family.input ? '#kert-meret' : undefined}>
                   <span class="label">Ajánlatkérőbe</span>
                 </button>
@@ -276,6 +277,7 @@ const jsonLd = [
                 <button type="button" data-step="1" aria-label="Több"><Icon name="Plus" /></button>
               </div>
               {product.unit && <span class="qty-unit">{product.unit}</span>}
+                {product.sqmPerM && <span class="qty-sqm" data-sqm={product.sqmPerM} aria-live="polite">= {product.sqmPerM.toLocaleString('hu-HU', { maximumFractionDigits: 2 })} m²</span>}
               <button type="button" class="btn btn-primary add-main" data-add-to-quote={JSON.stringify(publicProduct(product))} data-qty-from="#qty">
                 <span class="label">Ajánlatkérőbe</span>
               </button>
@@ -404,6 +406,21 @@ const jsonLd = [
   import { quote, clampQty, clampLen, normalizeCuts, totalPcs, barsNeeded, cutPcs } from '../../scripts/quote.js';
 
   // rendelési adatlap: a kitöltött adatok (config) külön ajánlatkérő-tételként – több eltérő ajtó is kérhető
+  // méterre rendelhető lemez: a mennyiség mellett a négyzetméter is látszik (pl. 1900 mm széles: 1 m = 1,9 m²)
+  document.querySelectorAll<HTMLElement>('[data-sqm]').forEach((out) => {
+    const input = out.closest('.order-row')?.querySelector<HTMLInputElement>('input[type="number"]');
+    if (!input) return;
+    const per = Number(out.dataset.sqm);
+    const show = () => {
+      const q = Math.max(1, Math.floor(Number(input.value) || 1));
+      out.textContent = `= ${(q * per).toLocaleString('hu-HU', { maximumFractionDigits: 2 })} m²`;
+    };
+    input.addEventListener('input', show);
+    input.addEventListener('change', show);
+    out.closest('.order-row')?.querySelectorAll('[data-step]').forEach((b) => b.addEventListener('click', () => setTimeout(show)));
+    show();
+  });
+
   const cform = document.querySelector('[data-config-form]');
   if (cform) {
     cform.querySelectorAll('select[data-value]').forEach((sel) =>
@@ -670,6 +687,7 @@ const jsonLd = [
   .video video { width: 100%; max-height: 420px; border-radius: var(--radius-sm); background: #000; display: block; }
   .video figcaption { margin-top: 6px; }
   .qty-unit { font-weight: 600; color: var(--muted); align-self: center; }
+  .qty-sqm { font-weight: 700; align-self: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .order-note { margin: 10px 0 0; font-size: 0.9rem; font-weight: 600; color: var(--accent-2); }
   .variant-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
   .variant-select { font-size: 1rem; padding: 12px 14px; }

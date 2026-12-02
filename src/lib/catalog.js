@@ -149,7 +149,7 @@ const withStock = (p) => (STOCK_GROUPS.has(p.group) && (excelSlugs.has(p.slug) |
 const GROUP_MERGES = { 'ponyvarendszer-kiegeszitok': 'elhuzhato-roloponyvas-rendszer' };
 // A Quadris által törlésre jelölt termékek (data/torolt_termekek.json) sehol nem jelennek meg
 export const products = [...excelProducts, ...extendedProducts, ...cloneProducts].filter((p) => !deleted[p.slug])
-  .map(withoutSupplierCodes).map(withoutProfileGeometry).map(withMudguardWeight).map(withWeightLabel).map(withCarton).map(withStock)
+  .map(withoutSupplierCodes).map(withoutProfileGeometry).map(withMudguardWeight).map(withWeightLabel).map(withCarton).map(withSqm).map(withStock)
   .map((p) => (GROUP_MERGES[p.group] ? { ...p, group: GROUP_MERGES[p.group] } : p));
 
 // Alkategóriák átnevezése (a Quadris kérésére a gyártó saját írásmódja szerint)
@@ -447,6 +447,18 @@ const PROFILE_NAME = /profil|hossztartó|kereszttartó|szelvény|laposrúd|(^|\s
 const SOFT_NO = /(^|[\s"(])(tartó|konzol|kengyel|lapka|sarokelem|összekötő|elem|zár|zsanér|görgő|kocsi|rúd|szegő)(\s|$)/i;
 // darabra (gyári hosszban) adott termékek: nem kapnak méretre vágós rendelőlapot (a Quadris kérése)
 // – az alumínium sarokoszlopok is, kivéve a méretre vágva adott profilokat (a slug eleje = a Quadris-cikkszám)
+// Üvegszálas poliészter lemezek: négyzetméterre adjuk, de folyóméterre rendelhetők (min. 1 m);
+// a szélességből a rendelt hossz négyzetmétere is látszik, pl. 1900 mm széles: 1 m = 1,9 m² (a Quadris kérése)
+function withSqm(p) {
+  if (p.group !== 'uvegszalas-polieszter' || p.unit) return p;
+  const w = Number(String(p.specs?.['Szélesség'] ?? '').replace(/\s/g, '').match(/^(\d+)mm$/)?.[1]);
+  if (!w) return p;
+  const sqm = w / 1000;
+  const specs = { ...p.specs, 'Minimális rendelés': `1 m (${huNum(sqm)} m²)` };
+  return { ...p, specs, unit: 'm', sqmPerM: sqm,
+    orderNote: `Méterre rendelhető, a legkisebb mennyiség 1 m. Az elszámolás négyzetméterre történik: 1 m = ${huNum(sqm)} m² (${w} mm szélesség).` };
+}
+
 const CORNER_POST_CUT = ['6612225-', '6612226-', '66k0800-', '6639604-', '6639692-'];
 const PIECE_ONLY = (p) => (['edscha', 'versus'].includes(p.category) && /kereszt?tartó/i.test(p.name))
   || (p.category === 'aluminium-sarok-oszlopok' && !CORNER_POST_CUT.some((c) => p.slug.startsWith(c)))
@@ -471,7 +483,7 @@ export const codeHiddenInGroup = () => true;
 // Böngészőnek küldhető termékadat (belső mezők nélkül)
 export function publicProduct(p) {
   return { slug: p.slug, code: p.code, name: p.name, group: p.group, image: p.images?.[0] ?? '', ...(p.codeLabel ? { codeLabel: p.codeLabel } : {}),
-    ...(p.unit ? { unit: p.unit, cartonM: p.cartonM } : {}),
+    ...(p.unit ? { unit: p.unit, cartonM: p.cartonM, ...(p.sqmPerM ? { sqmPerM: p.sqmPerM } : {}) } : {}),
     ...(p.family ? { variants: true } : isProfile(p) ? { profile: true } : {}) };
 }
 

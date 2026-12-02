@@ -226,7 +226,10 @@ import { SITE } from '../lib/site.js';
 
   // kartonra rendelhető tétel (gumi- és kéderprofilok): „3 karton · 300 m”
   function unitText(i) {
-    return `${i.unit}${i.cartonM ? ` · ${(i.qty * i.cartonM).toLocaleString('hu-HU', { maximumFractionDigits: 2 })} m` : ''}`;
+    const hu = (n) => n.toLocaleString('hu-HU', { maximumFractionDigits: 2 });
+    // méterre rendelhető, négyzetméterre elszámolt lemez (üvegszálas poliészter): „3 m · 5,7 m²”
+    if (i.sqmPerM) return `${i.unit} · ${hu(i.qty * i.sqmPerM)} m²`;
+    return `${i.unit}${i.cartonM ? ` · ${hu(i.qty * i.cartonM)} m` : ''}`;
   }
 
   function refreshUnit(li) {

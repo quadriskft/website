@@ -21,10 +21,10 @@ export function GET() {
       categoryName: categoryNames.get(`${p.group}/${p.category}`) ?? '',
       image: p.images?.[0] ?? '',
       // az ajánlatkérőbe tételhez: változatos termék (termékoldalon választható), profil (hossz × darab), mértékegység
-      ...(({ variants, profile, unit, cartonM }) => ({
+      ...(({ variants, profile, unit, cartonM, sqmPerM }) => ({
         ...(variants ? { variants } : {}),
         ...(profile ? { profile, stock: stockOf(p), ...(isWholeBar(p) ? { bar: true } : {}) } : {}),
-        ...(unit ? { unit, cartonM } : {}),
+        ...(unit ? { unit, cartonM, ...(sqmPerM ? { sqmPerM } : {}) } : {}),
       }))(publicProduct(familyOf(p.slug) ? { ...p, family: true } : p)),
     })),
   };
