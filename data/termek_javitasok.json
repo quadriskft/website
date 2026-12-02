@@ -5214,5 +5214,17 @@
    "Szakadási nyúlás": "200%"
   },
   "description": "Noppos felületű, csúszásgátló gumiszőnyeg rakterek, rámpák és járófelületek burkolására."
+ },
+ "noppos-gumiszonyeg-4012-4012-4-0-1500-10000": {
+  "name": "Noppos gumiszőnyeg 4012 4 mm, 1500×10000 mm, fekete",
+  "specs": {
+   "Szín": "fekete"
+  }
+ },
+ "noppos-gumiszonyeg-4012-4012g-4-0-1500-10000": {
+  "name": "Noppos gumiszőnyeg 4012 4 mm, 1500×10000 mm, szürke",
+  "specs": {
+   "Szín": "szürke"
+  }
  }
 }

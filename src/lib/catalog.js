@@ -111,6 +111,14 @@ const withoutProfileGeometry = (p) =>
     ? { ...p, specs: Object.fromEntries(Object.entries(p.specs).filter(([k]) => !HIDDEN_PROFILE_SPEC.test(k))) }
     : p;
 
+// A bővített katalógus angolul maradt színmegnevezései magyarul
+function withHuColor(p) {
+  const HU = { 'Black': 'fekete', 'Grey': 'szürke', 'Blue Transparent': 'kék, átlátszó', 'Black with blue dots': 'fekete, kék pöttyökkel',
+    'Black with grey dots': 'fekete, szürke pöttyökkel', 'Black interspersed with colours': 'fekete, színes szemcsékkel' };
+  const c = p.specs?.['Szín'];
+  return c && HU[c] ? { ...p, specs: { ...p.specs, 'Szín': HU[c] } } : p;
+}
+
 // A tömeg minden terméknél „Súly” néven jelenik meg (a Quadris kérése)
 const withWeightLabel = (p) => {
   if (!Object.keys(p.specs ?? {}).some((k) => /tömeg/i.test(k))) return p;
@@ -149,7 +157,7 @@ const withStock = (p) => (STOCK_GROUPS.has(p.group) && (excelSlugs.has(p.slug) |
 const GROUP_MERGES = { 'ponyvarendszer-kiegeszitok': 'elhuzhato-roloponyvas-rendszer' };
 // A Quadris által törlésre jelölt termékek (data/torolt_termekek.json) sehol nem jelennek meg
 export const products = [...excelProducts, ...extendedProducts, ...cloneProducts].filter((p) => !deleted[p.slug])
-  .map(withoutSupplierCodes).map(withoutProfileGeometry).map(withMudguardWeight).map(withWeightLabel).map(withCarton).map(withRoll).map(withSheet).map(withMatSqm).map(withSqm).map(withStock)
+  .map(withoutSupplierCodes).map(withoutProfileGeometry).map(withMudguardWeight).map(withHuColor).map(withWeightLabel).map(withCarton).map(withRoll).map(withSheet).map(withMatSqm).map(withSqm).map(withStock)
   .map((p) => (GROUP_MERGES[p.group] ? { ...p, group: GROUP_MERGES[p.group] } : p));
 
 // Alkategóriák átnevezése (a Quadris kérésére a gyártó saját írásmódja szerint)
