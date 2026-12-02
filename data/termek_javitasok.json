@@ -5186,7 +5186,8 @@
    "Min. hőmérséklet": "-20°C",
    "Max. hőmérséklet": "70°C"
   },
-  "description": "Csúszásmentes, könnyen tisztítható gumiszőnyeg lószállító felépítményekbe, utánfutókba és istállókba."
+  "description": "Csúszásmentes, könnyen tisztítható gumiszőnyeg lószállító felépítményekbe, utánfutókba és istállókba.",
+  "name": "G 27/2400x1200 Rámpaszőnyeg"
  },
  "g-17-1750x1550-mm-rampaszonyeg": {
   "code": "17/1550x1750",
@@ -5226,5 +5227,29 @@
   "specs": {
    "Szín": "szürke"
   }
+ },
+ "g-1600x1400-mm-rampaszonyeg": {
+  "name": "G 1600x1400 mm Rámpaszőnyeg"
+ },
+ "g-1800x1400-rampaszonyeg": {
+  "name": "G 1800x1400 Rámpaszőnyeg"
+ },
+ "g-1800x1600-rampaszonyeg": {
+  "name": "G 1800x1600 Rámpaszőnyeg"
+ },
+ "g-2000x1400-mm-rampaszonyeg": {
+  "name": "G 2000x1400 mm Rámpaszőnyeg"
+ },
+ "g-2000x1600-mm-rampaszonyeg": {
+  "name": "G 2000x1600 mm Rámpaszőnyeg"
+ },
+ "g-2200x1400-rampaszonyeg": {
+  "name": "G 2200x1400 Rámpaszőnyeg"
+ },
+ "g-2400x1400-rampaszonyeg": {
+  "name": "G 2400x1400 Rámpaszőnyeg"
+ },
+ "g-2400x2000-rampaszonyeg": {
+  "name": "G 2400x2000 Rámpaszőnyeg"
  }
 }
