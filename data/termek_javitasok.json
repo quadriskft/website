@@ -5174,5 +5174,12 @@
    "Ötvözet": "EN AW-6060",
    "Felület": "eloxált"
   }
+ },
+ "utanfuto-es-loszallito-gumiszonyeg-lm-17-0-1550-1750": {
+  "move": {
+   "group": "gumiszonyegek",
+   "category": "rampa-szonyeg"
+  },
+  "code": "17/1550x1750"
  }
 }
