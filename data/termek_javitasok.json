@@ -4812,10 +4812,16 @@
   }
  },
  "g-10x1000x2000-soft-gumi-lap": {
-  "name": "G 10x1000x2000 puha gumi lap"
+  "name": "G 10x1000x2000 puha gumi lap",
+  "specs": {
+   "Anyag": "EPDM"
+  }
  },
  "g-8x1000x2000-soft-gumi-lap": {
-  "name": "G 8x1000x2000 puha gumi lap"
+  "name": "G 8x1000x2000 puha gumi lap",
+  "specs": {
+   "Anyag": "EPDM"
+  }
  },
  "121018-sl-rakomanyrogzito-rud-alu-1650-2050-mm": {
   "specs": {
@@ -5167,11 +5173,6 @@
   "specs": {
    "Ötvözet": "EN AW-6060",
    "Felület": "eloxált"
-  }
- },
- "g-8x1000-soft-gumi": {
-  "specs": {
-   "Anyag": "EPDM"
   }
  }
 }
