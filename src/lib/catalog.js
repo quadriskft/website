@@ -114,9 +114,14 @@ const withoutProfileGeometry = (p) =>
 // A bővített katalógus angolul maradt színmegnevezései magyarul
 function withHuColor(p) {
   const HU = { 'Black': 'fekete', 'Grey': 'szürke', 'Blue Transparent': 'kék, átlátszó', 'Black with blue dots': 'fekete, kék pöttyökkel',
-    'Black with grey dots': 'fekete, szürke pöttyökkel', 'Black interspersed with colours': 'fekete, színes szemcsékkel' };
+    'Black with grey dots': 'fekete, szürke pöttyökkel', 'Black interspersed with colours': 'fekete, színes szemcsékkel', 'Ochreous': 'okkersárga' };
   const c = p.specs?.['Szín'];
-  return c && HU[c] ? { ...p, specs: { ...p.specs, 'Szín': HU[c] } } : p;
+  if (c) return HU[c] ? { ...p, specs: { ...p.specs, 'Szín': HU[c] } } : p;
+  // a saját (Quadris) gumiszőnyegeknél a szín nem volt megadva: a gumi fekete, a víztiszta PVC átlátszó
+  if (p.group !== 'gumiszonyegek') return p;
+  const mat = String(p.specs?.['Anyag'] ?? '');
+  const szin = /víztiszta/i.test(mat) ? 'átlátszó (víztiszta)' : /gumi|EPDM/i.test(mat) ? 'fekete' : '';
+  return szin ? { ...p, specs: { ...p.specs, 'Szín': szin } } : p;
 }
 
 // A tömeg minden terméknél „Súly” néven jelenik meg (a Quadris kérése)
