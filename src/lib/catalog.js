@@ -149,7 +149,7 @@ const withStock = (p) => (STOCK_GROUPS.has(p.group) && (excelSlugs.has(p.slug) |
 const GROUP_MERGES = { 'ponyvarendszer-kiegeszitok': 'elhuzhato-roloponyvas-rendszer' };
 // A Quadris által törlésre jelölt termékek (data/torolt_termekek.json) sehol nem jelennek meg
 export const products = [...excelProducts, ...extendedProducts, ...cloneProducts].filter((p) => !deleted[p.slug])
-  .map(withoutSupplierCodes).map(withoutProfileGeometry).map(withMudguardWeight).map(withWeightLabel).map(withCarton).map(withRoll).map(withSheet).map(withSqm).map(withStock)
+  .map(withoutSupplierCodes).map(withoutProfileGeometry).map(withMudguardWeight).map(withWeightLabel).map(withCarton).map(withRoll).map(withSheet).map(withMatSqm).map(withSqm).map(withStock)
   .map((p) => (GROUP_MERGES[p.group] ? { ...p, group: GROUP_MERGES[p.group] } : p));
 
 // Alkategóriák átnevezése (a Quadris kérésére a gyártó saját írásmódja szerint)
@@ -469,6 +469,38 @@ function withRoll(p) {
   const specs = { ...p.specs, 'Tekercs hossz': `${huNum(r.m)} m`, 'Kiszerelés (1 tekercs)': `${huNum(r.m)} m = ${huNum(sqm)} m²`, 'Minimális rendelés': `1 tekercs (${huNum(r.m)} m)` };
   return { ...p, specs, unit: 'tekercs', cartonM: r.m, sqmPerM: sqm,
     orderNote: `Tekercsre rendelhető: 1 tekercs = ${huNum(r.m)} m (${huNum(sqm)} m²). A tekercset nem vágjuk meg – a mennyiség tekercsben értendő, a számlázás négyzetméterre történik.` };
+}
+
+// Gumiszőnyegek, amelyeket négyzetméterre adunk (a Quadris kérése): a tekercses áru méterre rendelhető (min. 1 m,
+// tört mennyiség is), a táblás áru darabra; a rendelt mennyiség négyzetmétere mindig látszik
+function withMatSqm(p) {
+  // egész tekercsre rendelhető kategóriák (min. 1 tekercs) és a méterre / darabra rendelhetők
+  const ROLL_CATS = ['altalanos-gumi-szonyeg', 'noppos-gumi', 'bordas-es-mintas-gumiszonyegek'];
+  const CUT_CATS = ['istallo-szonyeg', 'cobra-szonyeg'];
+  if (p.group !== 'gumiszonyegek' || ![...ROLL_CATS, ...CUT_CATS].includes(p.category) || p.unit) return p;
+  const mm = (v) => Number(String(v ?? '').replace(/\s/g, '').match(/^(\d+)mm$/)?.[1]);
+  const size = String(p.specs?.['Méret'] ?? '').replace(/\s/g, '').match(/^(\d+)×(\d+)mm$/);
+  // a bővített katalógus termékeinél a méret „Szélesség [mm]” / „Hossz [mm]” adatként szerepel
+  const num = (k) => Number(String(p.specs?.[k] ?? '').replace(/\s/g, '')) || 0;
+  const [a, b] = size ? [Number(size[1]), Number(size[2])]
+    : num('Szélesség [mm]') ? [num('Szélesség [mm]'), num('Hossz [mm]')] : [mm(p.specs?.['Szélesség']), 0];
+  if (!a) return p;
+  if (b && Math.max(a, b) < 5000) {  // táblás áru
+    const sqm = a * b / 1e6;
+    return { ...p, specs: { ...p.specs, 'Minimális rendelés': `1 db (${huNum(sqm)} m²)` }, unit: 'db', sqmPerM: sqm,
+      orderNote: `Darabra rendelhető, a legkisebb mennyiség 1 db. A számlázás négyzetméterre történik: 1 db = ${huNum(sqm)} m² (${a} × ${b} mm).` };
+  }
+  const w = b ? Math.min(a, b) : a;
+  if (ROLL_CATS.includes(p.category) || p.specs?.['Tekercshossz']) {  // a megadott tekercshosszú („L: 10 m”) áru is egész tekercs  // egész tekercs: a hossz a méretből vagy a tekercshosszból, egyébként 10 m
+    const len = b ? Math.max(a, b) / 1000 : Number(String(p.specs?.['Tekercshossz'] ?? '').replace(',', '.').match(/^([\d.]+)\s*m$/)?.[1]) || 10;
+    const sqm = len * w / 1000;
+    return { ...p, specs: { ...p.specs, 'Tekercs hossz': `${huNum(len)} m`, 'Minimális rendelés': `1 tekercs (${huNum(len)} m = ${huNum(sqm)} m²)` },
+      unit: 'tekercs', cartonM: len, sqmPerM: sqm,
+      orderNote: `Tekercsre rendelhető, a legkisebb mennyiség 1 tekercs: 1 tekercs = ${huNum(len)} m (${huNum(sqm)} m²). A számlázás négyzetméterre történik.` };
+  }
+  const sqm = w / 1000;
+  return { ...p, specs: { ...p.specs, 'Minimális rendelés': `1 m (${huNum(sqm)} m²)` }, unit: 'm', sqmPerM: sqm,
+    orderNote: `Méterre rendelhető – tört mennyiség is megadható (pl. 2,5 m) –, a legkisebb mennyiség 1 m. A számlázás négyzetméterre történik: 1 m = ${huNum(sqm)} m² (${w} mm szélesség).` };
 }
 
 // Puha gumi lapok (táblás áru): darabra rendelhetők (min. 1 db), négyzetméterre számlázva – a lap méretéből számolva
