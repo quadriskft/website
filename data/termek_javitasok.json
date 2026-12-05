@@ -439,7 +439,10 @@
   "order": 8
  },
  "386083-csattakaro-muanyag-2-csavaros-10-db": {
-  "order": 9
+  "order": 9,
+  "alsoIn": [
+   "elhuzhato-roloponyvas-rendszer/ponyvafeszito-profilok-es-alkatreszei"
+  ]
  },
  "212143-ada-ajto-profil-also-gorgo-l": {
   "order": 10
