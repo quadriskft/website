@@ -544,23 +544,23 @@
   "fields": [
    {
     "id": "hossz",
-    "label": "Tetőrendszer hossza",
+    "label": "Hosszúság",
     "type": "number",
     "unit": "mm",
     "required": true,
-    "min": 2000,
-    "max": 14000,
-    "placeholder": "pl. 7000"
+    "min": 3500,
+    "max": 7000,
+    "placeholder": "3500–7000"
    },
    {
     "id": "magassag",
     "label": "Magasság",
-    "type": "number",
-    "unit": "mm",
+    "type": "select",
     "required": true,
-    "min": 1000,
-    "max": 3500,
-    "placeholder": "pl. 2400"
+    "options": [
+     "2100 mm",
+     "2400 mm"
+    ]
    }
   ]
  }
