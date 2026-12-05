@@ -14192,6 +14192,19 @@
     "/termekkepek/j50026-260ft-csapott-teteju-sarvedo-meretek.webp"
    ],
    "documents": []
+  },
+  {
+   "slug": "386092-rozsdamentes-gurtnis-spanner",
+   "code": "386092",
+   "name": "Rozsdamentes gurtnis spanner",
+   "group": "elhuzhato-roloponyvas-rendszer",
+   "category": "ponyvafeszito-profilok-es-alkatreszei",
+   "specs": {
+    "Anyag": "rozsdamentes acél"
+   },
+   "description": "Rozsdamentes hevederes (gurtnis) ponyvafeszítő.",
+   "images": [],
+   "source": "Quadris"
   }
  ],
  "moves": {
