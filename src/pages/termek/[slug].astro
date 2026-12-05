@@ -148,7 +148,7 @@ const jsonLd = [
             <h2 class="cut-title">{family.title ?? 'Rendelhető méretek'}</h2>
             <p class="muted small">{family.note ?? 'Gyári hosszban, darabra rendelhető – ezt a terméket nem vágjuk méretre.'}</p>
             {family.table && (
-              <div class="variant-table-wrap"><table class="variant-table">
+              <div class:list={['variant-table-wrap', { 'variant-list': family.list }]} tabindex={family.list ? 0 : undefined} aria-label={family.list ? 'Rendelhető méretek listája' : undefined}><table class="variant-table">
                 <thead><tr>{family.table.map((k) => <th scope="col">{k}</th>)}<th></th></tr></thead>
                 <tbody>
                   {familyMembers.map((m) => (
@@ -162,12 +162,15 @@ const jsonLd = [
                 </tbody>
               </table></div>
             )}
+            {/* lemezek: a méret nem legördülő listából választható, hanem a fenti (görgethető) méretlistából */}
+            {!family.list && (<>
             <label class="variant-label" for="variant">{family.label}</label>
             <select id="variant" class="input variant-select" data-variant data-variant-navigate={family.navigate ? '' : undefined}>
               {familyMembers.map((m) => (
                 <option value={m.slug} selected={m.slug === product.slug} data-product={JSON.stringify({ ...publicProduct({ ...m.product, family: true }), name: `${family.name} – ${m.value}` })}>{m.value}</option>
               ))}
             </select>
+            </>)}
             {family.input && (
               <div class="note-field" data-note-field>
                 <label class="variant-label" for="kert-meret">{family.input.label}</label>
@@ -707,6 +710,12 @@ const jsonLd = [
   .note-field:global(.invalid) .field-error { display: block; }
   .note-field:global(.invalid) input { border-color: #d33; }
   .variant-table-wrap { overflow-x: auto; margin: 4px 0 16px; }
+  /* lemezek méretlistája: néhány sor látszik, a többi a csúszkával görgethető */
+  .variant-table-wrap.variant-list { max-height: 236px; overflow-y: scroll; scrollbar-width: thin; scrollbar-color: var(--accent) var(--line); border: 1px solid var(--line); border-radius: 8px; }
+  .variant-table-wrap.variant-list thead th { position: sticky; top: 0; background: #fff; z-index: 1; box-shadow: 0 1px 0 var(--line); }
+  .variant-table-wrap.variant-list::-webkit-scrollbar { width: 10px; }
+  .variant-table-wrap.variant-list::-webkit-scrollbar-track { background: var(--line); border-radius: 8px; }
+  .variant-table-wrap.variant-list::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 8px; }
   .variant-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
   .variant-table td { white-space: nowrap; }
   .variant-table th, .variant-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }

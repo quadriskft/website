@@ -124,6 +124,13 @@ function withHuColor(p) {
   return szin ? { ...p, specs: { ...p.specs, 'Szín': szin } } : p;
 }
 
+// Lemezeknél (alumínium, rétegelt, üvegszálas) sehol nem jelenik meg az elérhetőség („rendelésre” stb. – a Quadris kérése)
+function withoutAvailability(p) {
+  const SHEET_GROUPS = ['aluminium-lemezek', 'csuszasmentes-retegelt-padlo', 'uvegszalas-polieszter'];
+  if (!SHEET_GROUPS.includes(p.group) || !Object.keys(p.specs ?? {}).some((k) => /^elérhetőség$/i.test(k))) return p;
+  return { ...p, specs: Object.fromEntries(Object.entries(p.specs).filter(([k]) => !/^elérhetőség$/i.test(k))) };
+}
+
 // A tömeg minden terméknél „Súly” néven jelenik meg (a Quadris kérése)
 const withWeightLabel = (p) => {
   if (!Object.keys(p.specs ?? {}).some((k) => /tömeg/i.test(k))) return p;
@@ -162,7 +169,7 @@ const withStock = (p) => (STOCK_GROUPS.has(p.group) && (excelSlugs.has(p.slug) |
 const GROUP_MERGES = { 'ponyvarendszer-kiegeszitok': 'elhuzhato-roloponyvas-rendszer' };
 // A Quadris által törlésre jelölt termékek (data/torolt_termekek.json) sehol nem jelennek meg
 export const products = [...excelProducts, ...extendedProducts, ...cloneProducts].filter((p) => !deleted[p.slug])
-  .map(withoutSupplierCodes).map(withoutProfileGeometry).map(withMudguardWeight).map(withHuColor).map(withWeightLabel).map(withCarton).map(withRoll).map(withSheet).map(withMatSqm).map(withSqm).map(withStock)
+  .map(withoutSupplierCodes).map(withoutProfileGeometry).map(withMudguardWeight).map(withHuColor).map(withoutAvailability).map(withWeightLabel).map(withCarton).map(withRoll).map(withSheet).map(withMatSqm).map(withSqm).map(withStock)
   .map((p) => (GROUP_MERGES[p.group] ? { ...p, group: GROUP_MERGES[p.group] } : p));
 
 // Alkategóriák átnevezése (a Quadris kérésére a gyártó saját írásmódja szerint)
@@ -258,7 +265,7 @@ for (const [id, f] of Object.entries(families)) {
   if (id.startsWith('_')) continue;
   if (f.separate) continue;  // csak másolat (clone), nem család: a tagok önálló termékként jelennek meg
   const members = Object.entries(f.members).map(([slug, value]) => ({ slug, value })).filter((m) => !deleted[m.slug]);
-  const fam = { id, name: f.name, label: f.label ?? 'Méret', title: f.title, note: f.note, table: f.table, rows: f.rows, input: f.input, lengths: f.lengths, clone: !!f.clone, navigate: !!(f.clone || f.navigate), members, leader: (f.leader && members.some((m) => m.slug === f.leader) ? f.leader : members[0]?.slug) };
+  const fam = { id, name: f.name, label: f.label ?? 'Méret', title: f.title, note: f.note, table: f.table, rows: f.rows, list: !!f.list, input: f.input, lengths: f.lengths, clone: !!f.clone, navigate: !!(f.clone || f.navigate), members, leader: (f.leader && members.some((m) => m.slug === f.leader) ? f.leader : members[0]?.slug) };
   for (const m of members) familyBySlug.set(m.slug, fam);
 }
 export function familyOf(slug) {

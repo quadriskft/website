@@ -256,7 +256,8 @@
    "pol-frigoser-high-gloss-1-5x2400-mm": "2400 mm",
    "pol-frigoser-high-gloss-1-5x2500-mm": "2500 mm",
    "pol-frigoser-high-gloss-1-5x2600-mm": "2600 mm"
-  }
+  },
+  "list": true
  },
  "pol-frigoser-high-gloss-2-0": {
   "name": "POL Frigoser High Gloss 2,0 mm",
@@ -274,7 +275,8 @@
    "pol-frigoser-high-gloss-2-0x2400-mm": "2400 mm",
    "pol-frigoser-high-gloss-2-0x2500-mm": "2500 mm",
    "pol-frigoser-high-gloss-2-0x2600-mm": "2600 mm"
-  }
+  },
+  "list": true
  },
  "polydet-high-gloss-1-5-corona": {
   "name": "POLYDET High Gloss 1,5 mm Corona",
@@ -293,7 +295,8 @@
    "polydet-high-gloss-2100-1-5-corona": "2100 mm",
    "polydet-high-gloss-2200-1-5-corona": "2200 mm",
    "polydet-high-gloss-2300-1-5-corona": "2300 mm"
-  }
+  },
+  "list": true
  },
  "polydet-performance-plus-1-8-corona": {
   "name": "POLYDET Performance Plus 1,8 mm CORONA",
@@ -310,7 +313,8 @@
    "polydet-performance-plus-2200-1-8-corona": "2200 mm",
    "polydet-performance-plus-2300-1-8-corona": "2300 mm",
    "polydet-performance-plus-2500-1-8-corona": "2500 mm"
-  }
+  },
+  "list": true
  },
  "polydet-performance-plus-1-5-roughened": {
   "name": "POLYDET Performance Plus 1,5 mm Roughened",
@@ -325,7 +329,8 @@
   "members": {
    "polydet-performance-plus-2000-1-5-roughened": "2000 mm",
    "polydet-performance-plus-2200-1-5-roughened": "2200 mm"
-  }
+  },
+  "list": true
  },
  "gumi-rampa-g-r-mpasz-nyeg": {
   "name": "Rámpaszőnyegek",
@@ -3223,144 +3228,148 @@
   "name": "Natúr rétegelt lemez – 9 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Natúr, bevonat nélküli nyír rétegelt falemez, 9 mm vastag – válassza ki a kívánt méretet.",
+  "note": "Natúr, bevonat nélküli nyír rétegelt falemez, 9 mm vastag – a rendelhető méretek az alábbi listában.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
-   "Hosszúság",
-   "Elérhetőség"
+   "Hosszúság"
   ],
   "rows": {
    "l-9x1250x2500mm-natur-retegelt-lemez": [
+    "9 mm",
     "1250 mm",
-    "2500 mm",
-    "rendelésre"
+    "2500 mm"
    ]
   },
   "members": {
    "l-9x1250x2500mm-natur-retegelt-lemez": "1250 × 2500 mm"
-  }
+  },
+  "list": true
  },
  "retegelt-fenolos-6-5": {
   "name": "Csúszásmentes fenolos rétegelt lemez – 6,5 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 6,5 mm vastag – válassza ki a kívánt méretet. Rétegelt lemez járó felületnek és gépjármű padlónak.",
+  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 6,5 mm vastag – a rendelhető méretek az alábbi listában. Rétegelt lemez járó felületnek és gépjármű padlónak.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
-   "Hosszúság",
-   "Elérhetőség"
+   "Hosszúság"
   ],
   "rows": {
    "l-6-5x1250x2500-mm-retegelt-lemez-fenolos": [
+    "6,5 mm",
     "1250 mm",
-    "2500 mm",
-    ""
+    "2500 mm"
    ],
    "l-6-5x1500x3000-mm-retegelt-lemez-fenol-bevonattal": [
+    "6,5 mm",
     "1500 mm",
-    "3000 mm",
-    "rendelésre"
+    "3000 mm"
    ]
   },
   "members": {
    "l-6-5x1250x2500-mm-retegelt-lemez-fenolos": "1250 × 2500 mm",
    "l-6-5x1500x3000-mm-retegelt-lemez-fenol-bevonattal": "1500 × 3000 mm"
-  }
+  },
+  "list": true
  },
  "retegelt-fenolos-9": {
   "name": "Csúszásmentes fenolos rétegelt lemez – 9 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 9 mm vastag – válassza ki a kívánt méretet. Rétegelt lemez járó felületnek és gépjármű padlónak.",
+  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 9 mm vastag – a rendelhető méretek az alábbi listában. Rétegelt lemez járó felületnek és gépjármű padlónak.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
-   "Hosszúság",
-   "Elérhetőség"
+   "Hosszúság"
   ],
   "rows": {
    "l-9x1250x2500-retegelt-lemez-fenolos": [
+    "9 mm",
     "1250 mm",
-    "2500 mm",
-    ""
+    "2500 mm"
    ],
    "l-9x1500x2500-retegelt-lemez-fenolos": [
+    "9 mm",
     "1500 mm",
-    "2500 mm",
-    "rendelésre"
+    "2500 mm"
    ]
   },
   "members": {
    "l-9x1250x2500-retegelt-lemez-fenolos": "1250 × 2500 mm",
    "l-9x1500x2500-retegelt-lemez-fenolos": "1500 × 2500 mm"
-  }
+  },
+  "list": true
  },
  "retegelt-fenolos-12": {
   "name": "Csúszásmentes fenolos rétegelt lemez – 12 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 12 mm vastag – válassza ki a kívánt méretet. Rétegelt lemez járó felületnek és gépjármű padlónak.",
+  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 12 mm vastag – a rendelhető méretek az alábbi listában. Rétegelt lemez járó felületnek és gépjármű padlónak.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
-   "Hosszúság",
-   "Elérhetőség"
+   "Hosszúság"
   ],
   "rows": {
    "l-12x1250x2500-mm-retegelt-lemez-fenolos": [
+    "12 mm",
     "1250 mm",
-    "2500 mm",
-    "rendelésre"
+    "2500 mm"
    ],
    "l-12x1500x2500-mm-retegelt-lemez-fenolos": [
+    "12 mm",
     "1500 mm",
-    "2500 mm",
-    "rendelésre"
+    "2500 mm"
    ]
   },
   "members": {
    "l-12x1250x2500-mm-retegelt-lemez-fenolos": "1250 × 2500 mm",
    "l-12x1500x2500-mm-retegelt-lemez-fenolos": "1500 × 2500 mm"
-  }
+  },
+  "list": true
  },
  "retegelt-fenolos-15": {
   "name": "Csúszásmentes fenolos rétegelt lemez – 15 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 15 mm vastag – válassza ki a kívánt méretet. Rétegelt lemez járó felületnek és gépjármű padlónak.",
+  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 15 mm vastag – a rendelhető méretek az alábbi listában. Rétegelt lemez járó felületnek és gépjármű padlónak.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
-   "Hosszúság",
-   "Elérhetőség"
+   "Hosszúság"
   ],
   "rows": {
    "l-15x1250x2200-retegelt-lemez-fenolos": [
+    "15 mm",
     "1250 mm",
-    "2200 mm",
-    ""
+    "2200 mm"
    ],
    "l-15x1250x2500-retegelt-lemez-fenolos": [
+    "15 mm",
     "1250 mm",
-    "2500 mm",
-    ""
+    "2500 mm"
    ],
    "l-15x1500x2500-retegelt-lemez-fenolos": [
+    "15 mm",
     "1500 mm",
-    "2500 mm",
-    ""
+    "2500 mm"
    ],
    "l-15x1500x3000-retegelt-lemez-fenolos": [
+    "15 mm",
     "1500 mm",
-    "3000 mm",
-    "rendelésre"
+    "3000 mm"
    ],
    "l-15x2150x4000-retegelt-lemez-fenolos": [
+    "15 mm",
     "2150 mm",
-    "4000 mm",
-    ""
+    "4000 mm"
    ]
   },
   "members": {
@@ -3369,92 +3378,98 @@
    "l-15x1500x2500-retegelt-lemez-fenolos": "1500 × 2500 mm",
    "l-15x1500x3000-retegelt-lemez-fenolos": "1500 × 3000 mm",
    "l-15x2150x4000-retegelt-lemez-fenolos": "2150 × 4000 mm"
-  }
+  },
+  "list": true
  },
  "retegelt-fenolos-18": {
   "name": "Csúszásmentes fenolos rétegelt lemez – 18 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 18 mm vastag – válassza ki a kívánt méretet. Rétegelt lemez járó felületnek és gépjármű padlónak.",
+  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 18 mm vastag – a rendelhető méretek az alábbi listában. Rétegelt lemez járó felületnek és gépjármű padlónak.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
-   "Hosszúság",
-   "Elérhetőség"
+   "Hosszúság"
   ],
   "rows": {
    "l-18x1250x2500-retegelt-lemez-fenolos": [
+    "18 mm",
     "1250 mm",
-    "2500 mm",
-    ""
+    "2500 mm"
    ],
    "l-18x1500x2500-retegelt-lemez-fenolos": [
+    "18 mm",
     "1500 mm",
-    "2500 mm",
-    ""
+    "2500 mm"
    ],
    "l-18x1500x3000-retegelt-lemez-fenolos": [
+    "18 mm",
     "1500 mm",
-    "3000 mm",
-    "rendelésre"
+    "3000 mm"
    ]
   },
   "members": {
    "l-18x1250x2500-retegelt-lemez-fenolos": "1250 × 2500 mm",
    "l-18x1500x2500-retegelt-lemez-fenolos": "1500 × 2500 mm",
    "l-18x1500x3000-retegelt-lemez-fenolos": "1500 × 3000 mm"
-  }
+  },
+  "list": true
  },
  "retegelt-fenolos-21": {
   "name": "Csúszásmentes fenolos rétegelt lemez – 21 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 21 mm vastag – válassza ki a kívánt méretet. Rétegelt lemez járó felületnek és gépjármű padlónak.",
+  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 21 mm vastag – a rendelhető méretek az alábbi listában. Rétegelt lemez járó felületnek és gépjármű padlónak.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
-   "Hosszúság",
-   "Elérhetőség"
+   "Hosszúság"
   ],
   "rows": {
    "l-21x1250x2500-retegelt-lemez-fenolos": [
+    "21 mm",
     "1250 mm",
-    "2500 mm",
-    ""
+    "2500 mm"
    ],
    "l-21x1500x2500-mm-retegelt-lemez-fenolos": [
+    "21 mm",
     "1500 mm",
-    "2500 mm",
-    ""
+    "2500 mm"
    ],
    "l-21x1500x3000-mm-retegelt-lemez-fenolos": [
+    "21 mm",
     "1500 mm",
-    "3000 mm",
-    "rendelésre"
+    "3000 mm"
    ]
   },
   "members": {
    "l-21x1250x2500-retegelt-lemez-fenolos": "1250 × 2500 mm",
    "l-21x1500x2500-mm-retegelt-lemez-fenolos": "1500 × 2500 mm",
    "l-21x1500x3000-mm-retegelt-lemez-fenolos": "1500 × 3000 mm"
-  }
+  },
+  "list": true
  },
  "retegelt-fenolos-24": {
   "name": "Csúszásmentes fenolos rétegelt lemez – 24 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 24 mm vastag – válassza ki a kívánt méretet. Rétegelt lemez járó felületnek és gépjármű padlónak.",
+  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 24 mm vastag – a rendelhető méretek az alábbi listában. Rétegelt lemez járó felületnek és gépjármű padlónak.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
    "Hosszúság"
   ],
   "rows": {
    "l-24x1250x2500-retegelt-lemez-fenolos": [
+    "24 mm",
     "1250 mm",
     "2500 mm"
    ],
    "l-24x1500x2500-retegelt-lemez-fenolos": [
+    "24 mm",
     "1500 mm",
     "2500 mm"
    ]
@@ -3462,24 +3477,28 @@
   "members": {
    "l-24x1250x2500-retegelt-lemez-fenolos": "1250 × 2500 mm",
    "l-24x1500x2500-retegelt-lemez-fenolos": "1500 × 2500 mm"
-  }
+  },
+  "list": true
  },
  "retegelt-fenolos-27": {
   "name": "Csúszásmentes fenolos rétegelt lemez – 27 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 27 mm vastag – válassza ki a kívánt méretet. Rétegelt lemez járó felületnek és gépjármű padlónak.",
+  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 27 mm vastag – a rendelhető méretek az alábbi listában. Rétegelt lemez járó felületnek és gépjármű padlónak.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
    "Hosszúság"
   ],
   "rows": {
    "l-27x1250x2500-retegelt-lemez-fenolos": [
+    "27 mm",
     "1250 mm",
     "2500 mm"
    ],
    "l-27x1500x2500-retegelt-lemez-fenolos": [
+    "27 mm",
     "1500 mm",
     "2500 mm"
    ]
@@ -3487,24 +3506,28 @@
   "members": {
    "l-27x1250x2500-retegelt-lemez-fenolos": "1250 × 2500 mm",
    "l-27x1500x2500-retegelt-lemez-fenolos": "1500 × 2500 mm"
-  }
+  },
+  "list": true
  },
  "retegelt-fenolos-30": {
   "name": "Csúszásmentes fenolos rétegelt lemez – 30 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 30 mm vastag – válassza ki a kívánt méretet. Rétegelt lemez járó felületnek és gépjármű padlónak.",
+  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes fenolbevonattal, 30 mm vastag – a rendelhető méretek az alábbi listában. Rétegelt lemez járó felületnek és gépjármű padlónak.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
    "Hosszúság"
   ],
   "rows": {
    "l-30x1250x2500-retegelt-lemez-fenolos": [
+    "30 mm",
     "1250 mm",
     "2500 mm"
    ],
    "l-30x1500x2500-retegelt-lemez-fenolos": [
+    "30 mm",
     "1500 mm",
     "2500 mm"
    ]
@@ -3512,24 +3535,28 @@
   "members": {
    "l-30x1250x2500-retegelt-lemez-fenolos": "1250 × 2500 mm",
    "l-30x1500x2500-retegelt-lemez-fenolos": "1500 × 2500 mm"
-  }
+  },
+  "list": true
  },
  "retegelt-hexa-15": {
   "name": "Csúszásmentes fenolos rétegelt lemez HEXA – 15 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes, hatszögmintás (HEXA) fenolbevonattal, 15 mm vastag – válassza ki a kívánt méretet. Rétegelt lemez járó felületnek és gépjármű padlónak.",
+  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes, hatszögmintás (HEXA) fenolbevonattal, 15 mm vastag – a rendelhető méretek az alábbi listában. Rétegelt lemez járó felületnek és gépjármű padlónak.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
    "Hosszúság"
   ],
   "rows": {
    "l-15x1250x2200-retegelt-lemez-fenolos-hexa": [
+    "15 mm",
     "1250 mm",
     "2200 mm"
    ],
    "l-15x1250x2500-retegelt-lemez-fenolos-hexa": [
+    "15 mm",
     "1250 mm",
     "2500 mm"
    ]
@@ -3537,46 +3564,53 @@
   "members": {
    "l-15x1250x2200-retegelt-lemez-fenolos-hexa": "1250 × 2200 mm",
    "l-15x1250x2500-retegelt-lemez-fenolos-hexa": "1250 × 2500 mm"
-  }
+  },
+  "list": true
  },
  "retegelt-hexa-18": {
   "name": "Csúszásmentes fenolos rétegelt lemez HEXA – 18 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes, hatszögmintás (HEXA) fenolbevonattal, 18 mm vastag – válassza ki a kívánt méretet. Rétegelt lemez járó felületnek és gépjármű padlónak.",
+  "note": "Nyír rétegelt falemez, egy oldalon csúszásmentes, hatszögmintás (HEXA) fenolbevonattal, 18 mm vastag – a rendelhető méretek az alábbi listában. Rétegelt lemez járó felületnek és gépjármű padlónak.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
    "Hosszúság"
   ],
   "rows": {
    "l-18x1250x2500-retegelt-lemez-fenolos-hexa": [
+    "18 mm",
     "1250 mm",
     "2500 mm"
    ]
   },
   "members": {
    "l-18x1250x2500-retegelt-lemez-fenolos-hexa": "1250 × 2500 mm"
-  }
+  },
+  "list": true
  },
  "alu-natur-1-5": {
   "name": "Natúr alumínium lemez – 1,5 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Natúr (felületkezelés nélküli) alumínium lemez, 1,5 mm vastag – válassza ki a kívánt méretet és ötvözetet.",
+  "note": "Natúr (felületkezelés nélküli) alumínium lemez, 1,5 mm vastag – a rendelhető méretek az alábbi listában.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
    "Hosszúság",
    "Ötvözet"
   ],
   "rows": {
    "s-1-5x1000x2000-mm-alu-lemez-en-aw-1050-h24": [
+    "1,5 mm",
     "1000 mm",
     "2000 mm",
     "EN AW-1050 H14/H24"
    ],
    "s-1-5x1250x2500-mm-alu-lemez-en-aw-1050-h24": [
+    "1,5 mm",
     "1250 mm",
     "2500 mm",
     "EN AW-1050 H14/H24"
@@ -3585,31 +3619,36 @@
   "members": {
    "s-1-5x1000x2000-mm-alu-lemez-en-aw-1050-h24": "1000 × 2000 mm (EN AW-1050 H14/H24)",
    "s-1-5x1250x2500-mm-alu-lemez-en-aw-1050-h24": "1250 × 2500 mm (EN AW-1050 H14/H24)"
-  }
+  },
+  "list": true
  },
  "alu-natur-2": {
   "name": "Natúr alumínium lemez – 2 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Natúr (felületkezelés nélküli) alumínium lemez, 2 mm vastag – válassza ki a kívánt méretet és ötvözetet.",
+  "note": "Natúr (felületkezelés nélküli) alumínium lemez, 2 mm vastag – a rendelhető méretek az alábbi listában.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
    "Hosszúság",
    "Ötvözet"
   ],
   "rows": {
    "s-2x1000x2000-mm-alu-lemez-en-aw-1050-h24": [
+    "2 mm",
     "1000 mm",
     "2000 mm",
     "EN AW-1050 H14/H24"
    ],
    "s-2x1250x2500-mm-alu-lemez-en-aw-1050-h24": [
+    "2 mm",
     "1250 mm",
     "2500 mm",
     "EN AW-1050 H14/H24"
    ],
    "s-2x1500x3000-mm-alu-lemez-en-aw-1050-h24": [
+    "2 mm",
     "1500 mm",
     "3000 mm",
     "EN AW-1050 H14/H24"
@@ -3619,61 +3658,72 @@
    "s-2x1000x2000-mm-alu-lemez-en-aw-1050-h24": "1000 × 2000 mm (EN AW-1050 H14/H24)",
    "s-2x1250x2500-mm-alu-lemez-en-aw-1050-h24": "1250 × 2500 mm (EN AW-1050 H14/H24)",
    "s-2x1500x3000-mm-alu-lemez-en-aw-1050-h24": "1500 × 3000 mm (EN AW-1050 H14/H24)"
-  }
+  },
+  "list": true
  },
  "alu-natur-3": {
   "name": "Natúr alumínium lemez – 3 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Natúr (felületkezelés nélküli) alumínium lemez, 3 mm vastag – válassza ki a kívánt méretet és ötvözetet.",
+  "note": "Natúr (felületkezelés nélküli) alumínium lemez, 3 mm vastag – a rendelhető méretek az alábbi listában.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
    "Hosszúság",
    "Ötvözet"
   ],
   "rows": {
    "s-3x1250x2500-mm-alu-lemez-en-aw-1050-h24": [
+    "3 mm",
     "1250 mm",
     "2500 mm",
     "EN AW-1050 H14/H24"
    ],
    "s-3x1250x3200-mm-alu-lemez-en-aw-1050a-h14-h24": [
+    "3 mm",
     "1250 mm",
     "3200 mm",
     "EN AW-1050A H14/H24"
    ],
    "s-3x1250x5000-mm-alu-lemez-en-aw-1050a-h14-h24": [
+    "3 mm",
     "1250 mm",
     "5000 mm",
     "EN AW-1050A H14/H24"
    ],
    "s-3x1250x6000-mm-alu-lemez-en-aw-1050a-h14-h24": [
+    "3 mm",
     "1250 mm",
     "6000 mm",
     "EN AW-1050A H14/H24"
    ],
    "s-3x1500x3000-mm-alu-lemez-en-aw-1050-h24": [
+    "3 mm",
     "1500 mm",
     "3000 mm",
     "EN AW-1050 H14/H24"
    ],
    "s-3x1500x3200-mm-alu-lemez-en-aw-1050a-h14-h24": [
+    "3 mm",
     "1500 mm",
     "3200 mm",
     "EN AW-1050A H14/H24"
    ],
    "s-3x1500x5000-mm-alu-lemez-en-aw-1050a-h14-h24": [
+    "3 mm",
     "1500 mm",
     "5000 mm",
     "EN AW-1050A H14/H24"
    ],
    "s-3x1500x6000-mm-alu-lemez-en-aw-1050a-h14-h24": [
+    "3 mm",
     "1500 mm",
     "6000 mm",
     "EN AW-1050A H14/H24"
    ],
    "s-3x2000x5000-mm-alu-lemez-en-573-3-al-mg-1-h14-h24": [
+    "3 mm",
     "2000 mm",
     "5000 mm",
     "EN AW-5005 H14/H24"
@@ -3689,21 +3739,24 @@
    "s-3x1500x5000-mm-alu-lemez-en-aw-1050a-h14-h24": "1500 × 5000 mm (EN AW-1050A H14/H24)",
    "s-3x1500x6000-mm-alu-lemez-en-aw-1050a-h14-h24": "1500 × 6000 mm (EN AW-1050A H14/H24)",
    "s-3x2000x5000-mm-alu-lemez-en-573-3-al-mg-1-h14-h24": "2000 × 5000 mm (EN AW-5005 H14/H24)"
-  }
+  },
+  "list": true
  },
  "alu-natur-6": {
   "name": "Natúr alumínium lemez – 6 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Natúr (felületkezelés nélküli) alumínium lemez, 6 mm vastag – válassza ki a kívánt méretet és ötvözetet.",
+  "note": "Natúr (felületkezelés nélküli) alumínium lemez, 6 mm vastag – a rendelhető méretek az alábbi listában.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
    "Hosszúság",
    "Ötvözet"
   ],
   "rows": {
    "s-6x1250x2500-mm-alu-lemez-en-aw-5754-h22": [
+    "6 mm",
     "1250 mm",
     "2500 mm",
     "EN AW-5754 H22"
@@ -3711,31 +3764,36 @@
   },
   "members": {
    "s-6x1250x2500-mm-alu-lemez-en-aw-5754-h22": "1250 × 2500 mm (EN AW-5754 H22)"
-  }
+  },
+  "list": true
  },
  "alu-elox-2": {
   "name": "Eloxált védőfóliás alumínium lemez – 2 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Eloxált, védőfóliás alumínium lemez, 2 mm vastag – válassza ki a kívánt méretet és ötvözetet.",
+  "note": "Eloxált, védőfóliás alumínium lemez, 2 mm vastag – a rendelhető méretek az alábbi listában.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
    "Hosszúság",
    "Ötvözet"
   ],
   "rows": {
    "s-2x1000x2000-mm-elox-alu-lemez-en-aw-5002": [
+    "2 mm",
     "1000 mm",
     "2000 mm",
     "EN AW-5002"
    ],
    "s-2x1250x2500-mm-elox-alu-lemez-en-aw-5005a-h14": [
+    "2 mm",
     "1250 mm",
     "2500 mm",
     "EN AW-5005 H12/H14"
    ],
    "s-2x1500x3000-mm-elox-alu-lemez-en-aw-5005-h12-h14-h24": [
+    "2 mm",
     "1500 mm",
     "3000 mm",
     "EN AW-5005 H12/H14/H24"
@@ -3745,31 +3803,36 @@
    "s-2x1000x2000-mm-elox-alu-lemez-en-aw-5002": "1000 × 2000 mm (EN AW-5002)",
    "s-2x1250x2500-mm-elox-alu-lemez-en-aw-5005a-h14": "1250 × 2500 mm (EN AW-5005 H12/H14)",
    "s-2x1500x3000-mm-elox-alu-lemez-en-aw-5005-h12-h14-h24": "1500 × 3000 mm (EN AW-5005 H12/H14/H24)"
-  }
+  },
+  "list": true
  },
  "alu-elox-3": {
   "name": "Eloxált védőfóliás alumínium lemez – 3 mm",
   "label": "Méret",
   "title": "Rendelhető méretek",
-  "note": "Eloxált, védőfóliás alumínium lemez, 3 mm vastag – válassza ki a kívánt méretet és ötvözetet.",
+  "note": "Eloxált, védőfóliás alumínium lemez, 3 mm vastag – a rendelhető méretek az alábbi listában.",
   "navigate": true,
   "table": [
+   "Vastagság",
    "Szélesség",
    "Hosszúság",
    "Ötvözet"
   ],
   "rows": {
    "s-3x1000x2000-mm-elox-alu-lemez-en-aw-5002": [
+    "3 mm",
     "1000 mm",
     "2000 mm",
     "EN AW-5002"
    ],
    "s-3x1250x2500-mm-elox-alu-lemez-en-aw-5005a-h14": [
+    "3 mm",
     "1250 mm",
     "2500 mm",
     "EN AW-5005A H12/H14"
    ],
    "s-3x1500x3000-mm-elox-alu-lemez-en-aw-5005a-h14": [
+    "3 mm",
     "1500 mm",
     "3000 mm",
     "EN AW-5005 H12/H14"
@@ -3779,7 +3842,247 @@
    "s-3x1000x2000-mm-elox-alu-lemez-en-aw-5002": "1000 × 2000 mm (EN AW-5002)",
    "s-3x1250x2500-mm-elox-alu-lemez-en-aw-5005a-h14": "1250 × 2500 mm (EN AW-5005A H12/H14)",
    "s-3x1500x3000-mm-elox-alu-lemez-en-aw-5005a-h14": "1500 × 3000 mm (EN AW-5005 H12/H14)"
-  }
+  },
+  "list": true
+ },
+ "alu-csepp-2-3-5": {
+  "name": "Cseppmintás alumínium lemez – 2/3,5 mm",
+  "label": "Méret",
+  "title": "Rendelhető méretek",
+  "note": "Cseppmintás (Quintett), csúszásgátló alumínium lemez, 2 mm vastag (mintával 3,5 mm) – a rendelhető méretek az alábbi listában.",
+  "navigate": true,
+  "table": [
+   "Vastagság",
+   "Szélesség",
+   "Hosszúság",
+   "Ötvözet"
+  ],
+  "rows": {
+   "s-2-3-5x1000x2000-mm-cseppmintas-en-aw-5754-h114": [
+    "2/3,5 mm",
+    "1000 mm",
+    "2000 mm",
+    "EN AW-5754 H114"
+   ],
+   "s-2-3-5x1250x2500-mm-cseppmintas-en-aw-5754-h114": [
+    "2/3,5 mm",
+    "1250 mm",
+    "2500 mm",
+    "EN AW-5754 H114"
+   ],
+   "s-2-3-5x1500x3000-mm-cseppmintas-en-aw-5754-h114": [
+    "2/3,5 mm",
+    "1500 mm",
+    "3000 mm",
+    "EN AW-5754 H114"
+   ]
+  },
+  "members": {
+   "s-2-3-5x1000x2000-mm-cseppmintas-en-aw-5754-h114": "1000 × 2000 mm (EN AW-5754 H114)",
+   "s-2-3-5x1250x2500-mm-cseppmintas-en-aw-5754-h114": "1250 × 2500 mm (EN AW-5754 H114)",
+   "s-2-3-5x1500x3000-mm-cseppmintas-en-aw-5754-h114": "1500 × 3000 mm (EN AW-5754 H114)"
+  },
+  "list": true
+ },
+ "alu-csepp-2-5-4": {
+  "name": "Cseppmintás alumínium lemez – 2,5/4 mm",
+  "label": "Méret",
+  "title": "Rendelhető méretek",
+  "note": "Cseppmintás (Quintett), csúszásgátló alumínium lemez, 2,5 mm vastag (mintával 4 mm).",
+  "navigate": true,
+  "table": [
+   "Vastagság",
+   "Szélesség",
+   "Hosszúság",
+   "Ötvözet"
+  ],
+  "rows": {
+   "s-2-5-4x1250x2500-mm-cseppmintas-en-aw-5754-h114": [
+    "2,5/4 mm",
+    "1250 mm",
+    "2500 mm",
+    "EN AW-5754 H114"
+   ]
+  },
+  "members": {
+   "s-2-5-4x1250x2500-mm-cseppmintas-en-aw-5754-h114": "1250 × 2500 mm (EN AW-5754 H114)"
+  },
+  "list": true
+ },
+ "alu-csepp-3-4-5": {
+  "name": "Cseppmintás alumínium lemez – 3/4,5 mm",
+  "label": "Méret",
+  "title": "Rendelhető méretek",
+  "note": "Cseppmintás (Quintett), csúszásgátló alumínium lemez, 3 mm vastag (mintával 4,5 mm).",
+  "navigate": true,
+  "table": [
+   "Vastagság",
+   "Szélesség",
+   "Hosszúság",
+   "Ötvözet"
+  ],
+  "rows": {
+   "s-3-4-5x1250x2500-mm-cseppmintas-en-aw-5754-h114": [
+    "3/4,5 mm",
+    "1250 mm",
+    "2500 mm",
+    "EN AW-5754 H114"
+   ]
+  },
+  "members": {
+   "s-3-4-5x1250x2500-mm-cseppmintas-en-aw-5754-h114": "1250 × 2500 mm (EN AW-5754 H114)"
+  },
+  "list": true
+ },
+ "alu-csepp-4-5-5": {
+  "name": "Cseppmintás alumínium lemez – 4/5,5 mm",
+  "label": "Méret",
+  "title": "Rendelhető méretek",
+  "note": "Cseppmintás (Quintett), csúszásgátló alumínium lemez, 4 mm vastag (mintával 5,5 mm).",
+  "navigate": true,
+  "table": [
+   "Vastagság",
+   "Szélesség",
+   "Hosszúság",
+   "Ötvözet"
+  ],
+  "rows": {
+   "s-4-5-5x1250x2500-mm-cseppmintas-en-aw-5754-h114": [
+    "4/5,5 mm",
+    "1250 mm",
+    "2500 mm",
+    "EN AW-5754 H114"
+   ]
+  },
+  "members": {
+   "s-4-5-5x1250x2500-mm-cseppmintas-en-aw-5754-h114": "1250 × 2500 mm (EN AW-5754 H114)"
+  },
+  "list": true
+ },
+ "alu-csepp-5-6-5": {
+  "name": "Cseppmintás alumínium lemez – 5/6,5 mm",
+  "label": "Méret",
+  "title": "Rendelhető méretek",
+  "note": "Cseppmintás (Quintett), csúszásgátló alumínium lemez, 5 mm vastag (mintával 6,5 mm).",
+  "navigate": true,
+  "table": [
+   "Vastagság",
+   "Szélesség",
+   "Hosszúság",
+   "Ötvözet"
+  ],
+  "rows": {
+   "s-5-6-5x1250x2500-mm-cseppmintas-en-aw-5754-h114": [
+    "5/6,5 mm",
+    "1250 mm",
+    "2500 mm",
+    "EN AW-5754 H114"
+   ]
+  },
+  "members": {
+   "s-5-6-5x1250x2500-mm-cseppmintas-en-aw-5754-h114": "1250 × 2500 mm (EN AW-5754 H114)"
+  },
+  "list": true
+ },
+ "alu-duett-1-5-2": {
+  "name": "DUETT cseppmintás alumínium lemez – 1,5/2 mm",
+  "label": "Méret",
+  "title": "Rendelhető méretek",
+  "note": "DUETT (kétirányú csepp) mintás, csúszásgátló alumínium lemez, 1,5 mm vastag (mintával 2 mm).",
+  "navigate": true,
+  "table": [
+   "Vastagság",
+   "Szélesség",
+   "Hosszúság",
+   "Ötvözet"
+  ],
+  "rows": {
+   "s-1-5-2x1500x3000-mm-duett-cseppmintas-alu-lemez-en-aw-5754-almg3-h114": [
+    "1,5/2 mm",
+    "1500 mm",
+    "3000 mm",
+    "EN AW-5754 (AlMg3) H114"
+   ]
+  },
+  "members": {
+   "s-1-5-2x1500x3000-mm-duett-cseppmintas-alu-lemez-en-aw-5754-almg3-h114": "1500 × 3000 mm (EN AW-5754 (AlMg3) H114)"
+  },
+  "list": true
+ },
+ "alu-diamond-1-5-2": {
+  "name": "Diamond mintás alumínium lemez – 1,5/2 mm",
+  "label": "Méret",
+  "title": "Rendelhető méretek",
+  "note": "Diamond (gyémánt) mintás alumínium lemez, 1,5 mm vastag (mintával 2 mm).",
+  "navigate": true,
+  "table": [
+   "Vastagság",
+   "Szélesség",
+   "Hosszúság",
+   "Ötvözet"
+  ],
+  "rows": {
+   "s-1-5-2x1000x2000-mm-diamond-alu-lemez-en-aw-3003-h224": [
+    "1,5/2 mm",
+    "1000 mm",
+    "2000 mm",
+    "EN AW-3003 H224"
+   ]
+  },
+  "members": {
+   "s-1-5-2x1000x2000-mm-diamond-alu-lemez-en-aw-3003-h224": "1000 × 2000 mm (EN AW-3003 H224)"
+  },
+  "list": true
+ },
+ "alu-rizs-2": {
+  "name": "Rizsmintás alumínium lemez – 2 mm",
+  "label": "Méret",
+  "title": "Rendelhető méretek",
+  "note": "Rizsmintás, csúszásgátló alumínium lemez, 2 mm vastag.",
+  "navigate": true,
+  "table": [
+   "Vastagság",
+   "Szélesség",
+   "Hosszúság",
+   "Ötvözet"
+  ],
+  "rows": {
+   "s-2x1250x2500-mm-rizs-mintas-alu-lemez-en-aw-3003-h22": [
+    "2 mm",
+    "1250 mm",
+    "2500 mm",
+    "EN AW-3003 H22"
+   ]
+  },
+  "members": {
+   "s-2x1250x2500-mm-rizs-mintas-alu-lemez-en-aw-3003-h22": "1250 × 2500 mm (EN AW-3003 H22)"
+  },
+  "list": true
+ },
+ "alu-rizs-2-7": {
+  "name": "Rizsmintás alumínium lemez – 2,7 mm",
+  "label": "Méret",
+  "title": "Rendelhető méretek",
+  "note": "Rizsmintás, csúszásgátló alumínium lemez, 2,7 mm vastag.",
+  "navigate": true,
+  "table": [
+   "Vastagság",
+   "Szélesség",
+   "Hosszúság",
+   "Ötvözet"
+  ],
+  "rows": {
+   "s-2-7x2500x6800-mm-rizs-mintas-alu-lemez-en-aw-5086-h32": [
+    "2,7 mm",
+    "2500 mm",
+    "6800 mm",
+    "EN AW-5086 H32"
+   ]
+  },
+  "members": {
+   "s-2-7x2500x6800-mm-rizs-mintas-alu-lemez-en-aw-5086-h32": "2500 × 6800 mm (EN AW-5086 H32)"
+  },
+  "list": true
  },
  "3562974-alu-hatso-400-mm-rakonca": {
   "name": "Alu hátsó rakonca 400 mm",
