@@ -56,7 +56,9 @@ const profile = !family && isProfile(product);
 // teljes szálban rendelhető (ipari félgyártmányok): minimum egy gyári szál, vágás esetén is a teljes szál fizetendő
 const wholeBar = profile && isWholeBar(product);
 // sok oszlopos típustáblázat / rendelési adatlap: kisebb fő kép, szélesebb rendelési rész (a „Kiválaszt” is látszik)
-const wideOrder = (family?.table?.length ?? 0) >= 4 || !!orderForm;
+// rövid adatlap (néhány méret): a szokásos egy képernyős elrendezés; a hosszú adatlap (hátsó ajtók) széles rendelési részt kap
+const bigForm = !!orderForm && orderForm.fields.length > 3;
+const wideOrder = (family?.table?.length ?? 0) >= 4 || bigForm;
 // gyári szálhossz (ha ismert) – tájékoztató a méretsorok mellé
 const stockLength = profile && !hideStock
   ? (specs.find(([k]) => /szálhossz|gyártási hossz|^hossz/i.test(k))?.[1] ?? product.name.match(/(\d{1,2} ?\d{3})\s*mm\b(?!.*mm)/)?.[1])
@@ -98,7 +100,7 @@ const jsonLd = [
 <Base crumbs={navCrumbs} back={backTo} title={product.code ? `${product.name} (${product.code})` : product.name} description={description} image={product.images?.[0]} type="product" jsonLd={jsonLd}>
   <div class="container">
 
-    <div class:list={['product', { 'wide-order': wideOrder, fit: !orderForm, 'multi-img': gallery.length > 1, dense: !!family && specs.length > 6, 'thumbs-in': gallery.length > 1 && !orderForm && !heroVideo }]}>
+    <div class:list={['product', { 'wide-order': wideOrder, fit: !bigForm, 'multi-img': gallery.length > 1, dense: !!family && specs.length > 6, 'thumbs-in': gallery.length > 1 && !bigForm && !heroVideo }]}>
       <div class:list={['media', { 'has-specs': specs.length > 0 }]}>
         <div class="media-frame">
         {heroVideo
@@ -822,6 +824,16 @@ const jsonLd = [
     .fit .cut-note-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
     .fit .cut-note { min-height: 0; height: 36px; margin-top: 6px; padding-top: 7px; padding-bottom: 7px; font-size: 0.9rem; resize: none; }
     .fit .cut-actions { margin: 6px 0 0; }
+    /* rövid rendelési adatlap (pl. tetőrendszer méretei): tömör, balra igazított űrlap, hogy a műszaki adatok is kiférjenek */
+    .fit .order.config-order { justify-content: flex-start; padding: 14px 20px; text-align: left; }
+    .fit .config-order > .muted.small { display: none; }
+    .fit .config-order .cut-title { margin: 0; }
+    .fit .config-grid { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px 14px; margin: 8px 0 0; }
+    .fit .config-field { gap: 3px; }
+    .fit .config-field label { font-size: 0.8rem; }
+    .fit .config-field .input { padding: 7px 11px; font-size: 0.92rem; }
+    .fit .config-order .cut-note { margin-top: 8px; }
+    .fit .config-order .order-row { margin-top: 8px; }
     .fit .order .btn { padding-top: 10px; padding-bottom: 10px; }
   }
   /* alacsony képernyőn (kis laptop, nagyított böngésző) az árra vonatkozó megjegyzés nem fér ki a méretre vágós / mérettáblás dobozba */

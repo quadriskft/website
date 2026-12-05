@@ -419,15 +419,6 @@
     "egyebUnit": "mm",
     "egyebMin": 1500,
     "egyebMax": 2600
-   },
-   {
-    "id": "magassag",
-    "label": "Felépítmény belmagassága",
-    "type": "number",
-    "unit": "mm",
-    "min": 1000,
-    "max": 3500,
-    "placeholder": "pl. 2300"
    }
   ]
  },
@@ -457,15 +448,6 @@
     "egyebUnit": "mm",
     "egyebMin": 1500,
     "egyebMax": 2600
-   },
-   {
-    "id": "magassag",
-    "label": "Felépítmény belmagassága",
-    "type": "number",
-    "unit": "mm",
-    "min": 1000,
-    "max": 3500,
-    "placeholder": "pl. 2300"
    }
   ]
  },
@@ -495,15 +477,6 @@
     "egyebUnit": "mm",
     "egyebMin": 1500,
     "egyebMax": 2600
-   },
-   {
-    "id": "magassag",
-    "label": "Felépítmény belmagassága",
-    "type": "number",
-    "unit": "mm",
-    "min": 1000,
-    "max": 3500,
-    "placeholder": "pl. 2300"
    }
   ]
  },
@@ -533,15 +506,6 @@
     "egyebUnit": "mm",
     "egyebMin": 1500,
     "egyebMax": 2600
-   },
-   {
-    "id": "magassag",
-    "label": "Felépítmény belmagassága",
-    "type": "number",
-    "unit": "mm",
-    "min": 1000,
-    "max": 3500,
-    "placeholder": "pl. 2300"
    }
   ]
  },
@@ -571,15 +535,32 @@
     "egyebUnit": "mm",
     "egyebMin": 1500,
     "egyebMax": 2600
+   }
+  ]
+ },
+ "21-ada-slider-teto-rendszer": {
+  "title": "Rendelési adatlap – ADA-Slider tető rendszer",
+  "intro": "Adja meg a tetőrendszer méreteit – ezek alapján pontos ajánlatot készítünk. A *-gal jelölt mezők kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "hossz",
+    "label": "Tetőrendszer hossza",
+    "type": "number",
+    "unit": "mm",
+    "required": true,
+    "min": 2000,
+    "max": 14000,
+    "placeholder": "pl. 7000"
    },
    {
     "id": "magassag",
-    "label": "Felépítmény belmagassága",
+    "label": "Magasság",
     "type": "number",
     "unit": "mm",
+    "required": true,
     "min": 1000,
     "max": 3500,
-    "placeholder": "pl. 2300"
+    "placeholder": "pl. 2400"
    }
   ]
  }
