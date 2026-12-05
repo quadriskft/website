@@ -45,10 +45,11 @@ if (fam?.list && fam.rows && fam.table) {
   .card-sizes a { font-size: 0.74rem; padding: 3px 9px; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .product-card { display: flex; flex-direction: column; padding: 12px; }
   .product-link { color: inherit; text-decoration: none !important; display: block; flex: 1; position: relative; }
-  /* cikkszám a kártya képén (a Quadris kérése): a termék megnyitása nélkül is látszik */
-  .code-badge { position: absolute; top: 6px; left: 6px; z-index: 2; max-width: calc(100% - 12px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
-    padding: 1px 9px; border-radius: var(--radius-btn); background: #e3ebee; border: 1px solid #b9c7cd; color: #0f1b24;
+  /* cikkszám a kártyán, a kép alatt (a Quadris kérése): a termék megnyitása nélkül is látszik, a rajzot nem takarja */
+  .code-badge { display: block; width: fit-content; max-width: calc(100% - 8px); margin: 8px auto 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    padding: 1px 10px; border-radius: var(--radius-btn); background: #e3ebee; border: 1px solid #b9c7cd; color: #0f1b24;
     font-size: 0.86rem; font-weight: 800; letter-spacing: 0.03em; line-height: 1.45; font-variant-numeric: tabular-nums; }
+  .code-badge + h3, .code-badge + .stock-badge { margin-top: 6px; }
   h3 { font-size: 0.97rem; font-weight: 600; margin: 12px 4px 6px; line-height: 1.35; color: var(--navy); }
   .product-link:hover h3 { color: var(--accent); }
   .stock-badge { display: inline-flex; align-items: center; gap: 4px; margin: 10px 4px 0; padding: 3px 9px; border-radius: var(--radius-btn);
@@ -70,5 +71,6 @@ if (fam?.list && fam.rows && fam.table) {
     .product-card { padding: 8px; }
     h3 { font-size: 0.9rem; margin: 10px 2px 4px; }
     .add-btn { width: 100%; justify-content: center; }
+    .code-badge { font-size: 0.8rem; padding: 0 8px; margin-top: 6px; }
   }
 </style>
