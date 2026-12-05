@@ -392,5 +392,195 @@
     ]
    }
   ]
+ },
+ "e-compact-cs-toloteto-rendszer": {
+  "title": "Rendelési adatlap – Compact CS tolótető rendszer",
+  "intro": "Adja meg a tetőrendszer méreteit – ezek alapján pontos ajánlatot készítünk. A *-gal jelölt mezők kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "hossz",
+    "label": "Tetőrendszer hossza",
+    "type": "number",
+    "unit": "mm",
+    "required": true,
+    "min": 2000,
+    "max": 14000,
+    "placeholder": "pl. 7800"
+   },
+   {
+    "id": "szelesseg",
+    "label": "Felépítmény külső szélessége",
+    "type": "select",
+    "required": true,
+    "options": [
+     "2550 mm"
+    ],
+    "egyeb": true,
+    "egyebUnit": "mm",
+    "egyebMin": 1500,
+    "egyebMax": 2600
+   },
+   {
+    "id": "magassag",
+    "label": "Felépítmény belmagassága",
+    "type": "number",
+    "unit": "mm",
+    "min": 1000,
+    "max": 3500,
+    "placeholder": "pl. 2300"
+   }
+  ]
+ },
+ "e-compact-fix-teto-rendszer": {
+  "title": "Rendelési adatlap – Compact FIX tető rendszer",
+  "intro": "Adja meg a tetőrendszer méreteit – ezek alapján pontos ajánlatot készítünk. A *-gal jelölt mezők kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "hossz",
+    "label": "Tetőrendszer hossza",
+    "type": "number",
+    "unit": "mm",
+    "required": true,
+    "min": 2000,
+    "max": 14000,
+    "placeholder": "pl. 7800"
+   },
+   {
+    "id": "szelesseg",
+    "label": "Felépítmény külső szélessége",
+    "type": "select",
+    "required": true,
+    "options": [
+     "2550 mm"
+    ],
+    "egyeb": true,
+    "egyebUnit": "mm",
+    "egyebMin": 1500,
+    "egyebMax": 2600
+   },
+   {
+    "id": "magassag",
+    "label": "Felépítmény belmagassága",
+    "type": "number",
+    "unit": "mm",
+    "min": 1000,
+    "max": 3500,
+    "placeholder": "pl. 2300"
+   }
+  ]
+ },
+ "versus-micro-trike-toloteto-rendszer": {
+  "title": "Rendelési adatlap – MICRO TRIKE tolótető rendszer",
+  "intro": "Adja meg a tetőrendszer méreteit – ezek alapján pontos ajánlatot készítünk. A *-gal jelölt mezők kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "hossz",
+    "label": "Tetőrendszer hossza",
+    "type": "number",
+    "unit": "mm",
+    "required": true,
+    "min": 2000,
+    "max": 14000,
+    "placeholder": "pl. 7800"
+   },
+   {
+    "id": "szelesseg",
+    "label": "Felépítmény külső szélessége",
+    "type": "select",
+    "required": true,
+    "options": [
+     "2550 mm"
+    ],
+    "egyeb": true,
+    "egyebUnit": "mm",
+    "egyebMin": 1500,
+    "egyebMax": 2600
+   },
+   {
+    "id": "magassag",
+    "label": "Felépítmény belmagassága",
+    "type": "number",
+    "unit": "mm",
+    "min": 1000,
+    "max": 3500,
+    "placeholder": "pl. 2300"
+   }
+  ]
+ },
+ "versus-duo-trike-l-toloteto-rendszer": {
+  "title": "Rendelési adatlap – DUO TRIKE L tolótető rendszer",
+  "intro": "Adja meg a tetőrendszer méreteit – ezek alapján pontos ajánlatot készítünk. A *-gal jelölt mezők kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "hossz",
+    "label": "Tetőrendszer hossza",
+    "type": "number",
+    "unit": "mm",
+    "required": true,
+    "min": 2000,
+    "max": 14000,
+    "placeholder": "pl. 7800"
+   },
+   {
+    "id": "szelesseg",
+    "label": "Felépítmény külső szélessége",
+    "type": "select",
+    "required": true,
+    "options": [
+     "2550 mm"
+    ],
+    "egyeb": true,
+    "egyebUnit": "mm",
+    "egyebMin": 1500,
+    "egyebMax": 2600
+   },
+   {
+    "id": "magassag",
+    "label": "Felépítmény belmagassága",
+    "type": "number",
+    "unit": "mm",
+    "min": 1000,
+    "max": 3500,
+    "placeholder": "pl. 2300"
+   }
+  ]
+ },
+ "versus-pico-toloteto-rendszer": {
+  "title": "Rendelési adatlap – PICO tolótető rendszer",
+  "intro": "Adja meg a tetőrendszer méreteit – ezek alapján pontos ajánlatot készítünk. A *-gal jelölt mezők kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "hossz",
+    "label": "Tetőrendszer hossza",
+    "type": "number",
+    "unit": "mm",
+    "required": true,
+    "min": 2000,
+    "max": 14000,
+    "placeholder": "pl. 7800"
+   },
+   {
+    "id": "szelesseg",
+    "label": "Felépítmény külső szélessége",
+    "type": "select",
+    "required": true,
+    "options": [
+     "2550 mm"
+    ],
+    "egyeb": true,
+    "egyebUnit": "mm",
+    "egyebMin": 1500,
+    "egyebMax": 2600
+   },
+   {
+    "id": "magassag",
+    "label": "Felépítmény belmagassága",
+    "type": "number",
+    "unit": "mm",
+    "min": 1000,
+    "max": 3500,
+    "placeholder": "pl. 2300"
+   }
+  ]
  }
 }
