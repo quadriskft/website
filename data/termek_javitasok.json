@@ -5291,5 +5291,47 @@
  },
  "s-3x1500x6000-mm-alu-lemez-en-aw-1050a-h14-h24": {
   "name": "SN 3x1500x6000 mm Alu lemez EN AW-1050A H14/H24"
+ },
+ "353510-potkerektarto-szimpla": {
+  "move": {
+   "group": "sarvedok-szerszamosladak",
+   "category": "potkerek-tartok"
+  }
+ },
+ "353530-potkerektarto-dupla": {
+  "move": {
+   "group": "sarvedok-szerszamosladak",
+   "category": "potkerek-tartok"
+  }
+ },
+ "353550-potkerektarto-felfogatas-355": {
+  "move": {
+   "group": "sarvedok-szerszamosladak",
+   "category": "potkerek-tartok"
+  }
+ },
+ "353555-potkerektarto-felfogatas-255": {
+  "move": {
+   "group": "sarvedok-szerszamosladak",
+   "category": "potkerek-tartok"
+  }
+ },
+ "402006-40-kerek-ek-tartokonzol": {
+  "move": {
+   "group": "sarvedok-szerszamosladak",
+   "category": "potkerek-tartok"
+  }
+ },
+ "402016-42-kerek-ek-tartokonzol": {
+  "move": {
+   "group": "sarvedok-szerszamosladak",
+   "category": "potkerek-tartok"
+  }
+ },
+ "501029-th-potkerektarto-1235x450-mm-ts": {
+  "move": {
+   "group": "sarvedok-szerszamosladak",
+   "category": "potkerek-tartok"
+  }
  }
 }

@@ -2017,5 +2017,11 @@
   "code": "SM 4/0",
   "date": "2026-12-02",
   "reason": "duplikátum: összevonva a G 4x1200x10000 Noppos gumiszőnyeg termékkel (a Quadris kérése)"
+ },
+ "231725-n-belga-h-szego-25-mm": {
+  "name": "Belga \"h\" szegő 25 mm, natúr",
+  "code": "231725/n",
+  "date": "2026-12-07",
+  "reason": "a Quadris kérésére (cikkszám-táblázat: törölhető termék)"
  }
 }

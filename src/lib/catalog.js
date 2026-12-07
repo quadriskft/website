@@ -219,6 +219,7 @@ const QUADRIS_CATEGORIES = [
   ['hatso-ajtok-es-athajto-rampak', '4-szarnyu', '4 szárnyú', '2-szarnyu'],
   ['rakomanyrogzites', 'altalanos-platos-rakomanyrogzites', 'Általános platós rakományrögzítés', 'rakomanyrogzites'],
   ['sarvedok-szerszamosladak', 'ives-sarvedok', 'Íves sárvédők', 'sarvedok'],
+  ['sarvedok-szerszamosladak', 'potkerek-tartok', 'Pótkerék tartók', 'ives-sarvedok'],  // a Platós alkatrészekből áthelyezve (a Quadris kérése)
 ];
 for (const [gs, slug, name, after] of QUADRIS_CATEGORIES) {
   const g = groupList.find((x) => x.slug === gs);
