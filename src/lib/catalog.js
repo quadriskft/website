@@ -219,7 +219,7 @@ const QUADRIS_CATEGORIES = [
   ['hatso-ajtok-es-athajto-rampak', '4-szarnyu', '4 szárnyú', '2-szarnyu'],
   ['rakomanyrogzites', 'altalanos-platos-rakomanyrogzites', 'Általános platós rakományrögzítés', 'rakomanyrogzites'],
   ['sarvedok-szerszamosladak', 'ives-sarvedok', 'Íves sárvédők', 'sarvedok'],
-  ['gumiszonyegek', 'design-szonyeg', 'Design szőnyeg', '^'],  // '^' = a csoport első alkategóriája (a Quadris kérése)
+  ['gumiszonyegek', 'design-szonyeg', 'Design szőnyeg', 'altalanos-gumi-szonyeg'],
   ['sarvedok-szerszamosladak', 'potkerek-tartok', 'Pótkerék tartók', 'ives-sarvedok'],  // a Platós alkatrészekből áthelyezve (a Quadris kérése)
 ];
 for (const [gs, slug, name, after] of QUADRIS_CATEGORIES) {
@@ -250,6 +250,8 @@ for (const [from, to, after] of CATEGORY_COPIES) {
 const CATEGORY_MOVES = {
   'platos-alkatreszek-es-kiegeszitok': [['fellepo', 'z-zarak']],
   'acel-es-alu-rakoncak-es-szegok': [['dg', null]],  // null = a végére
+  // puha gumi, rámpaszőnyegek, istálló szőnyegek, általános, design, noppos, majd a többi (a Quadris kérése)
+  'gumiszonyegek': [['istallo-szonyeg', 'rampa-szonyeg']],
 };
 for (const g of groupList) {
   for (const [slug, after] of CATEGORY_MOVES[g.slug] ?? []) {
