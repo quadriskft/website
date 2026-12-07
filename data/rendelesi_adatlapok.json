@@ -579,5 +579,21 @@
     ]
    }
   ]
+ },
+ "352240-ellendarabos-szego-400mm-r-l": {
+  "title": "Rendelési adatlap – Ellendarabos szegő 400 mm",
+  "intro": "Válassza ki a kivitelt. A jobbos és a balos szegő cikkszáma azonos. A *-gal jelölt mező kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "kivitel",
+    "label": "Kivitel",
+    "type": "select",
+    "required": true,
+    "options": [
+     "jobbos",
+     "balos"
+    ]
+   }
+  ]
  }
 }
