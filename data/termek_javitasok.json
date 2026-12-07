@@ -5221,7 +5221,11 @@
    "Szakítószilárdság": "3 MPa",
    "Szakadási nyúlás": "200%"
   },
-  "description": "Noppos felületű, csúszásgátló gumiszőnyeg rakterek, rámpák és járófelületek burkolására."
+  "description": "Noppos felületű, csúszásgátló gumiszőnyeg rakterek, rámpák és járófelületek burkolására.",
+  "move": {
+   "group": "gumiszonyegek",
+   "category": "design-szonyeg"
+  }
  },
  "noppos-gumiszonyeg-4012-4012-4-0-1500-10000": {
   "name": "Noppos gumiszőnyeg 4012 4 mm, 1500×10000 mm, fekete",
@@ -5332,6 +5336,30 @@
   "move": {
    "group": "sarvedok-szerszamosladak",
    "category": "potkerek-tartok"
+  }
+ },
+ "g-3x1200x10000-mm-amoeba-gumiszonyeg": {
+  "move": {
+   "group": "gumiszonyegek",
+   "category": "design-szonyeg"
+  }
+ },
+ "g-3x1500x10000-mm-amoeba-gumiszonyeg": {
+  "move": {
+   "group": "gumiszonyegek",
+   "category": "design-szonyeg"
+  }
+ },
+ "g-3x2200x10000-mm-diamond-mintas-gumi": {
+  "move": {
+   "group": "gumiszonyegek",
+   "category": "design-szonyeg"
+  }
+ },
+ "g-4x1200x10000-vidar-coin-noppos-gumiszonyeg": {
+  "move": {
+   "group": "gumiszonyegek",
+   "category": "design-szonyeg"
   }
  }
 }

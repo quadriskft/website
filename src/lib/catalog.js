@@ -219,13 +219,14 @@ const QUADRIS_CATEGORIES = [
   ['hatso-ajtok-es-athajto-rampak', '4-szarnyu', '4 szárnyú', '2-szarnyu'],
   ['rakomanyrogzites', 'altalanos-platos-rakomanyrogzites', 'Általános platós rakományrögzítés', 'rakomanyrogzites'],
   ['sarvedok-szerszamosladak', 'ives-sarvedok', 'Íves sárvédők', 'sarvedok'],
+  ['gumiszonyegek', 'design-szonyeg', 'Design szőnyeg', '^'],  // '^' = a csoport első alkategóriája (a Quadris kérése)
   ['sarvedok-szerszamosladak', 'potkerek-tartok', 'Pótkerék tartók', 'ives-sarvedok'],  // a Platós alkatrészekből áthelyezve (a Quadris kérése)
 ];
 for (const [gs, slug, name, after] of QUADRIS_CATEGORIES) {
   const g = groupList.find((x) => x.slug === gs);
   if (!g || g.categories.some((c) => c.slug === slug)) continue;
   const j = g.categories.findIndex((c) => c.slug === after);
-  g.categories.splice(j < 0 ? g.categories.length : j + 1, 0, { slug, name });
+  g.categories.splice(after === '^' ? 0 : j < 0 ? g.categories.length : j + 1, 0, { slug, name });
 }
 // Egész alkategória megjelenítése egy másik csoportban is (a termékek a helyükön maradnak):
 // [forrás "csoport/alkategória", cél "csoport/alkategória", amely alkategória után kerüljön]
@@ -496,7 +497,7 @@ function withRoll(p) {
 // tört mennyiség is), a táblás áru darabra; a rendelt mennyiség négyzetmétere mindig látszik
 function withMatSqm(p) {
   // egész tekercsre rendelhető kategóriák (min. 1 tekercs) és a méterre / darabra rendelhetők
-  const ROLL_CATS = ['altalanos-gumi-szonyeg', 'noppos-gumi', 'bordas-es-mintas-gumiszonyegek'];
+  const ROLL_CATS = ['design-szonyeg', 'altalanos-gumi-szonyeg', 'noppos-gumi', 'bordas-es-mintas-gumiszonyegek'];
   const CUT_CATS = ['istallo-szonyeg', 'cobra-szonyeg'];
   if (p.group !== 'gumiszonyegek' || ![...ROLL_CATS, ...CUT_CATS].includes(p.category) || p.unit) return p;
   const mm = (v) => Number(String(v ?? '').replace(/\s/g, '').match(/^(\d+)mm$/)?.[1]);
