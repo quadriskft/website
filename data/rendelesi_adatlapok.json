@@ -595,5 +595,117 @@
     ]
    }
   ]
+ },
+ "354400-nem-peremes-400-z-zar-r-l": {
+  "title": "Rendelési adatlap – Nem peremes 400 Z-zár",
+  "intro": "Válassza ki a kivitelt. A jobbos és a balos zár cikkszáma azonos. A *-gal jelölt mező kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "kivitel",
+    "label": "Kivitel",
+    "type": "select",
+    "required": true,
+    "options": [
+     "jobbos",
+     "balos"
+    ]
+   }
+  ]
+ },
+ "354500-nem-peremes-500-mm-z-zar-r-l": {
+  "title": "Rendelési adatlap – Nem peremes 500 mm Z-zár",
+  "intro": "Válassza ki a kivitelt. A jobbos és a balos zár cikkszáma azonos. A *-gal jelölt mező kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "kivitel",
+    "label": "Kivitel",
+    "type": "select",
+    "required": true,
+    "options": [
+     "jobbos",
+     "balos"
+    ]
+   }
+  ]
+ },
+ "354600-nem-peremes-600-mm-z-zar-r-l": {
+  "title": "Rendelési adatlap – Nem peremes 600 mm Z-zár",
+  "intro": "Válassza ki a kivitelt. A jobbos és a balos zár cikkszáma azonos. A *-gal jelölt mező kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "kivitel",
+    "label": "Kivitel",
+    "type": "select",
+    "required": true,
+    "options": [
+     "jobbos",
+     "balos"
+    ]
+   }
+  ]
+ },
+ "354800-nem-peremes-800-mm-z-zar-r-l": {
+  "title": "Rendelési adatlap – Nem peremes 800 mm Z-zár",
+  "intro": "Válassza ki a kivitelt. A jobbos és a balos zár cikkszáma azonos. A *-gal jelölt mező kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "kivitel",
+    "label": "Kivitel",
+    "type": "select",
+    "required": true,
+    "options": [
+     "jobbos",
+     "balos"
+    ]
+   }
+  ]
+ },
+ "357400-peremes-z-zar-400-mm-r-l": {
+  "title": "Rendelési adatlap – Peremes Z-zár 400 mm",
+  "intro": "Válassza ki a kivitelt. A jobbos és a balos zár cikkszáma azonos. A *-gal jelölt mező kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "kivitel",
+    "label": "Kivitel",
+    "type": "select",
+    "required": true,
+    "options": [
+     "jobbos",
+     "balos"
+    ]
+   }
+  ]
+ },
+ "357401-peremes-z-zar-600-mm-r-l": {
+  "title": "Rendelési adatlap – Peremes Z-zár 600 mm",
+  "intro": "Válassza ki a kivitelt. A jobbos és a balos zár cikkszáma azonos. A *-gal jelölt mező kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "kivitel",
+    "label": "Kivitel",
+    "type": "select",
+    "required": true,
+    "options": [
+     "jobbos",
+     "balos"
+    ]
+   }
+  ]
+ },
+ "357500-peremes-z-zar-500-mm-r-l": {
+  "title": "Rendelési adatlap – Peremes Z-zár 500 mm",
+  "intro": "Válassza ki a kivitelt. A jobbos és a balos zár cikkszáma azonos. A *-gal jelölt mező kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "kivitel",
+    "label": "Kivitel",
+    "type": "select",
+    "required": true,
+    "options": [
+     "jobbos",
+     "balos"
+    ]
+   }
+  ]
  }
 }
