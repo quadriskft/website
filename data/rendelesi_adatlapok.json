@@ -723,5 +723,21 @@
     ]
    }
   ]
+ },
+ "35003-4-dg-500-elso-rakonca-j-b": {
+  "title": "Rendelési adatlap – DG 500 Első rakonca",
+  "intro": "Válassza ki a kivitelt. A jobbos és a balos rakonca cikkszáma azonos. A *-gal jelölt mező kitöltése kötelező.",
+  "fields": [
+   {
+    "id": "kivitel",
+    "label": "Kivitel",
+    "type": "select",
+    "required": true,
+    "options": [
+     "jobbos",
+     "balos"
+    ]
+   }
+  ]
  }
 }

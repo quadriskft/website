@@ -5361,5 +5361,23 @@
    "group": "gumiszonyegek",
    "category": "design-szonyeg"
   }
+ },
+ "35000-dg-500-koztes-rakonca": {
+  "specs": {
+   "Oldalfal magasság": "500 mm",
+   "Anyag": "acél"
+  }
+ },
+ "35001-2-dg-500-hatso-rakonca-j-b": {
+  "specs": {
+   "Oldalfal magasság": "500 mm",
+   "Anyag": "acél"
+  }
+ },
+ "35003-4-dg-500-elso-rakonca-j-b": {
+  "specs": {
+   "Oldalfal magasság": "500 mm",
+   "Anyag": "acél"
+  }
  }
 }
